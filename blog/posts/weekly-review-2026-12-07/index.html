@@ -150,7 +150,20 @@ footer .sig { letter-spacing: 0.1em; }
 </section>
 
 <section>
-  <div class="section-title"><span class="num">05</span>本周建议</div>
+  <div class="section-title"><span class="num">05</span>体重 · 体脂（Fitdays 晨称）</div>
+  <div class="section-desc">来源：Fitdays 云 · welland 体脂秤 · 截至 12-04 共 4 天 · 12-05~07 待更新</div>
+  <div class="kpi-grid">
+    <div class="kpi-card accent"><div class="kpi-label">平均晨重</div><div class="kpi-value">66.0</div><div class="kpi-unit">kg</div><div class="kpi-sub">4 天 · 65.2–66.35 kg</div></div>
+    <div class="kpi-card accent2"><div class="kpi-label">体脂率</div><div class="kpi-value">16.8</div><div class="kpi-unit">% 起</div><div class="kpi-sub">区间 16.8–17.6 · 12-04 新低</div></div>
+    <div class="kpi-card"><div class="kpi-label">骨骼肌量</div><div class="kpi-value">29.1</div><div class="kpi-unit">kg</div><div class="kpi-sub">28.88–29.33 · 基本守住</div></div>
+    <div class="kpi-card recover"><div class="kpi-label">内脏脂肪</div><div class="kpi-value">5</div><div class="kpi-sub">持平 · BMI 22.3–22.7</div></div>
+  </div>
+  <figure class="chart-figure"><figcaption>晨重与体脂率（体重 kg · 左轴 / 体脂率 % · 右轴）</figcaption><div id="chart-weight" style="width:100%;min-height:260px"></div></figure>
+  <div class="insight"><div class="insight-title">体重体脂双创新低</div><p><b>12-04 晨 65.20 kg / 体脂率 16.8%</b>，双双刷新 8 月底有记录以来的低点——绍兴 21 km 大课 + 一周规律训练的累积效应。骨骼肌 28.88 kg 基本守住（周内高点 29.33 kg 波动 < 0.5 kg），减的是脂肪不是肌肉。周末若体脂率稳定在 17% 以下，说明这轮减脂节奏健康。</p></div>
+</section>
+
+<section>
+  <div class="section-title"><span class="num">06</span>本周建议</div>
   <div class="insight warn"><div class="insight-title">① 12-05 必须主动恢复</div><p>负荷比 6 天 Optimized，继续冲就会出现 HRV 下跌 + RHR 上升的经典过载。建议泡沫轴 + 20min 轻松走，或直接休息一天。周六 12-06 如果有比赛/长距离课，<b>12-05 的恢复日就是为此服务的</b>。</p></div>
   <div class="insight"><div class="insight-title">② 睡前白噪音 + 早 30min 上床</div><p>TGRS 接受带来的学术兴奋需要 1–2 天才能回落。手表放客厅，白噪音打断反刍循环，比意志力更有效。</p></div>
   <div class="insight recover"><div class="insight-title">③ 值得庆祝，不要自责</div><p>绍兴 21km + TGRS 接受 + 负荷 1.31 连冲 6 天——身体的恢复系统已经在说"我撑得住"。用一天恢复换来下一周更强的节奏，比"我应该再努力一点"更理性。</p></div>
@@ -229,6 +242,20 @@ load.setOption(Object.assign({}, base, {
   ]
 }));
 window.addEventListener('resize', function(){ load.resize(); });
+
+var weight = mk('chart-weight', {
+  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04','12-05','12-06','12-07'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  yAxis: [
+    { type: 'value', name: 'kg', min: 64, max: 68, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
+    { type: 'value', name: '%', min: 16, max: 19, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { show: false } }
+  ],
+  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  series: [
+    { name: '体重 kg', type: 'line', smooth: true, yAxisIndex: 0, data: [66.35,66.10,66.30,65.20,null,null,null], symbolSize: 8, itemStyle: { color: '#3d9bff' }, lineStyle: { width: 2.5 }, connectNulls: false, markPoint: { data: [{ type: 'min', itemStyle: { color: '#22c39a' }, label: { fontSize: 10, formatter: '{c}' } }] } },
+    { name: '体脂率 %', type: 'line', smooth: true, yAxisIndex: 1, data: [17.4,17.4,17.6,16.8,null,null,null], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2, type: 'dashed' }, connectNulls: false }
+  ]
+});
+window.addEventListener('resize', function(){ weight.resize(); });
 </script>
 </body>
 </html>
