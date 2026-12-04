@@ -57,25 +57,92 @@
             另有 2,534 个测试场景用于独立评估。
         </p>
 
-        <div class="section-label">主要结果</div>
+        <div class="section-label">模拟测试集：逐高度评估</div>
+        <p>
+            表中给出 U-Net 与 <strong>单样本 DDIM</strong> 在三个代表性高度上的详细指标
+            （U-Net MAE ↓ Corr ↑ / CSI 越高越好）。CSI@2 和 CSI@−1 分别对应强上升气流
+            （w &gt; 2 m s<sup>-1</sup>）和下沉气流（w &lt; −1 m s<sup>-1</sup>）的事件检测能力。
+        </p>
         <table class="result-table">
-            <tr><th>指标</th><th>U-Net</th><th>DDIM</th></tr>
-            <tr><td>全柱相关系数 R</td><td><strong>0.83</strong></td><td>保留分布结构</td></tr>
-            <tr><td>MAE (m s<sup>-1</sup>)</td><td><strong>0.24</strong></td><td>—</td></tr>
-            <tr><td>不确定性量化</td><td>—</td><td>提供集合不确定性</td></tr>
-            <tr><td>极值保持</td><td>较平滑</td><td>更好保留对流柱结构</td></tr>
+            <tr><th rowspan="2" style="width:12%">模型</th><th rowspan="2" style="width:12%">高度</th><th rowspan="2" style="width:12%">MAE (m s<sup>-1</sup>)</th><th rowspan="2" style="width:10%">相关系数</th><th colspan="2" style="text-align:center">FID / KL ↓</th><th rowspan="2" style="width:10%">CSI@2 上升</th><th rowspan="2" style="width:10%">CSI@−1 下沉</th></tr>
+            <tr><th>FID</th><th>KL</th></tr>
+            <tr><td rowspan="3"><strong>U-Net</strong></td><td>1.5 km</td><td><strong>0.202</strong></td><td>0.751</td><td>45.67</td><td>0.103</td><td>0.379</td><td>0.211</td></tr>
+            <tr><td>4.5 km</td><td><strong>0.191</strong></td><td><strong>0.894</strong></td><td>30.10</td><td>0.006</td><td><strong>0.643</strong></td><td>0.294</td></tr>
+            <tr><td>9.6 km</td><td>0.324</td><td>0.850</td><td>19.57</td><td>0.059</td><td>0.564</td><td>0.008</td></tr>
+            <tr><td rowspan="3">DDIM<br><small>(单样本)</small></td><td>1.5 km</td><td>0.256</td><td>0.641</td><td><strong>10.06</strong></td><td>0.002</td><td>0.335</td><td>0.198</td></tr>
+            <tr><td>4.5 km</td><td>0.246</td><td>0.844</td><td><strong>8.25</strong></td><td><strong>0.003</strong></td><td>0.534</td><td>0.251</td></tr>
+            <tr><td>9.6 km</td><td>0.532</td><td>0.740</td><td><strong>13.64</strong></td><td><strong>0.031</strong></td><td>0.407</td><td>0.063</td></tr>
         </table>
         <p>
-            用真实 GPM 数据反演的台风案例与 <strong>EarthCARE CPR</strong> 的独立多普勒观测进行对比，
-            在整体结构和垂直分布上取得了令人鼓舞的一致性。
+            U-Net 在三个高度上均取得更低的 MAE 和更高的相关系数——
+            在 4.5 km（降水结构最丰富的高度带）达到全柱最高的 <strong>R = 0.894</strong>、
+            <strong>MAE = 0.191 m s<sup>-1</sup></strong>、<strong>CSI@2 = 0.643</strong>。
+            而单样本 DDIM 的优势体现在分布保真度上：FID 和 KL 散度在所有高度上均显著低于 U-Net
+            （例如 4.5 km KL: 0.003 vs 0.006），说明生成模型更好地保留了垂直速度的边缘概率分布。
+            但 DDIM 的点估计误差更大，尤其在底层和高层——MAE 分别比 U-Net 高 27% 和 64%。
+        </p>
+
+        <p>
+            <strong>DDIM 10 成员集合均值</strong>在不牺牲分布保真度的前提下显著降低了点估计误差：
+            以 4.5 km 为例，MAE 从单样本的 0.246 降至 0.198（接近 U-Net 的 0.191），
+            RMSE 从 0.417 降至 0.338，相关系数从 0.844 提升至 0.889。
+            但集合均值会带来局部结构的过度平滑，因此单样本与集合均值各有用途：
+            前者保留分布形态和邻域尺度的对流极值结构，后者提供更稳健的点估计。
+        </p>
+
+        <p>
+            <strong>邻域尺度 CSI</strong>（CSI@2_P4 / CSI@−1_P4，4×4 max pooling 后）揭示了一个重要细节：
+            DDIM 在 1.5 km 和 9.6 km 的下沉气流 CSI 超过了 U-Net
+            （9.6 km: 0.085 vs 0.010），表明生成模型在邻域范围内对弱运动区的组织有更好的表达。
+        </p>
+
+        <div class="section-label">真实观测评估（跨域验证）</div>
+        <p>
+            模拟测试验证了"学得到"；接下来用两个独立的星载/地基多普勒参考检验
+            模拟→卫星映射的<strong>跨域迁移性</strong>：
+        </p>
+        <p>
+            <strong>① EarthCARE CPR</strong>：使用 JAXA  coincidence 数据集的 11 个轨道交叉样本
+            （时间差 ±15 min，足迹重叠 &lt; 5 km；多为非台风降水系统）。
+            DDIM 在全高度合并分布上的 KL 散度为 <strong>0.542</strong>，略低于 U-Net 的 0.576；
+            这种优势在 4.5 km 和 9.6 km 更为明显。
+            定性上，GPM 反演能够正确恢复深对流柱的上升中心，
+            但在层状降水和弱运动区与 CPR 的差异更大——这与模型在模拟测试中的表现一致。
+        </p>
+        <p>
+            <strong>② VDRAS</strong>：使用三个 GPM 过境台风（Lekima、Muifa）的地基多普勒四维变分分析
+            作为三维结构参考。由于 VDRAS 垂直速度经动力平滑后振幅较弱，此处用符号阈值
+            （w &gt; 0 / w &lt; 0 m s<sup>-1</sup>）而非幅度阈值。
+            上升气流 CSI 为 <strong>0.39–0.58</strong>（不同高度、不同模型），
+            U-Net 在所有三个高度上的上升 CSI 略高（如 9.6 km: 0.545 vs DDIM 0.519）；
+            而 DDIM 在低层和中层的下沉 CSI 和 FSS 相当或更优，
+            暗示其对弱运动区的邻域尺度组织表达更好。
+            <em>注：9.6 km 的下沉统计有效样本极少，应作定性解读。</em>
+        </p>
+        <p>
+            综合来看，两组独立参考共同表明：双频降水雷达反演能够可靠识别
+            <strong>组织化深对流上升气流</strong>，但在层状/弱运动区和下沉气流上不确定性更大。
+            DDIM 集合散布本身可作为这种不确定性的相对置信度指标——散布大小与局部误差的相关性可达 0.998。
         </p>
 
         <div class="section-label">关键发现</div>
         <ul>
-            <li><strong>双频信息至关重要</strong>：消融实验表明 DFR 输入对反演精度有显著贡献</li>
-            <li><strong>输入归因分析</strong>：Integrated Gradients 揭示不同高度的雷达变量对反演的相对重要性</li>
-            <li><strong>Domain gap</strong>：模拟与观测之间存在可识别的分布差异，未来需更精细的前向算子校准</li>
-            <li><strong>物理可解释性</strong>：DDIM 集合散布可用于诊断反演的不确定性来源</li>
+            <li><strong>双频信息贡献可量化</strong>：与仅用 Ku 相比，加入 DFR 在 4.5 km 使 MAE 从 0.194 降至 0.191、相关系数从 0.876 升至 0.894、CSI@2 从 0.594 升至 0.643；在 9.6 km 也有一致但幅度较小的提升</li>
+            <li><strong>输入归因</strong>：Integrated Gradients 显示 U-Net 最关注 Ku 反射率在 2.7–4.5 km 的贡献
+                （重要性 0.340–0.362），以及 DFR 在 5.7–7.8 km 的贡献（0.264–0.324）——
+                恰对应融化层上方冰相粒子的散射差异最显著的高度带</li>
+            <li><strong>微物理鲁棒性</strong>：U-Net 在 Thompson 和 Morrison 两种微物理方案上表现几乎一致
+                （对流主导区相关系数 0.883–0.903，MAE 差异低于 3%），差异仅局限于弱回波 bin</li>
+            <li><strong>模拟偏差可解释</strong>：与 TC-RADAR 机载多普勒观测对比显示，1 km WRF 经过 5×5 km 平均后
+                会严重压缩下沉气流尾部（P1 被低估 53%–59%），但上升气流极值尾部（P99）一致</li>
+            <li><strong>反演的物理一致性</strong>：从真实 GPM 观测的统计来看，反演的垂直速度与
+                冰云厚度（ICD）存在预期物理联系——当柱最大上升气流超过 5 m s<sup>-1</sup> 时，
+                ICD 从弱运动区的 2–6 km 增至 8–10 km；DFR 随上升气流先降后升的非单调关系
+                也反映了粒子尺寸、浓度、相态与衰减效应的竞争</li>
+            <li><strong>DDIM 集合散布 = 不确定性指标</strong>：在相同雷达观测量下，
+                DDIM 十个成员反演差异较大的样本确实对应更大的点估计误差，
+                散布与 MAE 的相关性可达 <strong>0.998</strong>；
+                散布极小（L2(Ku) &lt; 1.5 dB、L2(DFR) &lt; 0.5 dB）但真实垂直速度方向相反的极端歧义案例也存在</li>
         </ul>
 
         <div class="section-label">意义</div>

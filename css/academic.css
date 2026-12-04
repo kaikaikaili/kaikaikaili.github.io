@@ -337,6 +337,10 @@ a.pub-title:hover { color: var(--accent-dark); }
 }
 .result-table th, .result-table td {
     padding: 10px 14px; border: 1px solid var(--line); text-align: left;
+    vertical-align: middle;
+}
+.result-table th[rowspan], .result-table td[rowspan] {
+    text-align: center;
 }
 .result-table th {
     background: var(--accent-soft); color: var(--accent-dark);
