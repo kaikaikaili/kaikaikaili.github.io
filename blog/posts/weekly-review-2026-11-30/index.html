@@ -124,21 +124,21 @@ footer .sig { letter-spacing: 0.1em; }
 </section>
 
 <section>
-  <div class="section-title"><span class="num">03</span>睡眠 · 仅周末数据</div>
-  <div class="section-desc">COROS "最近 7 天"数据仅覆盖 11-28~30 三天；前半周睡眠数据缺失</div>
-  <figure class="chart-figure"><figcaption>睡眠时长（分钟 · 分段堆积 · 仅 3 天）</figcaption><div id="chart-sleep" style="width:100%;min-height:280px"></div></figure>
-  <div class="insight"><div class="insight-title">周末睡眠结构不错</div><p>11-28（赛前一天）8h 0min、深睡 57min；11-29（绍兴半马当天）7h 32min、深睡 40min（赛后偏短）；11-30（周日）7h 40min、深睡 <b>98min</b>（周峰值）。深睡在训练后第二天自然回升是好信号，身体在主动修复。</p></div>
+  <div class="section-title"><span class="num">03</span>睡眠 · 全周七天</div>
+  <div class="section-desc">COROS 手表全程记录 · 11-26 含 32min 午睡 · 睡眠评分 79–92</div>
+  <figure class="chart-figure"><figcaption>睡眠时长（分钟 · 分段堆积 · 全周 7 天）</figcaption><div id="chart-sleep" style="width:100%;min-height:280px"></div></figure>
+  <div class="insight"><div class="insight-title">全周 7h13–7h48 · 出差赶路日睡眠受压</div><p>周均 <b>7h35min</b>。11-26（赛前休息日）7h48 + 午睡 32min、评分 <b>92</b> 为周峰值；11-27 出发赶路日跌到 7h13 / 评分 81；11-29 比赛夜 21:46 早睡但深睡仅 9%（周谷值）；11-30 深睡反弹到 <b>98min（21%）</b>——大课后的主动修复，和体重体脂那节"骨骼肌没掉"相互印证。全程没有一晚低于 7h，出差周睡眠管理合格。</p></div>
 </section>
 
 <section>
-  <div class="section-title"><span class="num">04</span>恢复 · 周末三天评估</div>
-  <div class="section-desc">HRV、RHR、压力、负荷比 · COROS 仅返回最近 7 天，覆盖 11-28~30</div>
+  <div class="section-title"><span class="num">04</span>恢复 · 全周七天</div>
+  <div class="section-desc">HRV / RHR / 负荷比 · 7 天无一低于 Normal 区间</div>
   <div class="chart-grid">
-    <figure class="chart-figure"><figcaption>睡眠 HRV（ms · 基线 101ms）</figcaption><div id="chart-hrv" style="width:100%;min-height:240px"></div></figure>
+    <figure class="chart-figure"><figcaption>睡眠 HRV（ms · 基线 99→101ms）</figcaption><div id="chart-hrv" style="width:100%;min-height:240px"></div></figure>
     <figure class="chart-figure"><figcaption>静息心率 RHR（bpm）</figcaption><div id="chart-rhr" style="width:100%;min-height:240px"></div></figure>
   </div>
   <figure class="chart-figure"><figcaption>训练负荷（STL / LTL / 负荷比）</figcaption><div id="chart-load" style="width:100%;min-height:260px"></div></figure>
-  <div class="insight recover"><div class="insight-title">✓ HRV 全线 Normal · RHR 稳定</div><p>11-28 HRV 113 ms（Above normal）—— 赛前日身体松弛，11-29 绍兴半马当天 HRV 106 ms（Normal），11-30 周日 106 ms。RHR 三天 <b>42–44 bpm</b> 稳定。这组组合（HRV 不崩 + RHR 不跳）说明 <b>赛前减量 + 周末大课 + 周日过渡</b> 这个节奏完全 hold 住了，没有累积疲劳。</p></div>
+  <div class="insight recover"><div class="insight-title">✓ 两次 Above normal 都出现在高强度前夜</div><p>11-25 HRV <b>120 ms</b>（Above normal）——场地激活课 3×1km 前夜，身体松弛、神经系统兴奋，是赛前状态的典型 HRV 形态；11-28（绍兴赛前日）113 ms（Above normal）同型。比赛及赛后三天 106/106/106 全部 Normal，<b>7 天无一跌出 Normal 区间</b>。RHR 42–47 bpm：11-26 出差赶路日冲到周峰值 47，比赛日反而最低 42，赛后轻微回升到 45。</p></div>
   <div class="insight"><div class="insight-title">负荷比 1.31 → 1.19 自然回落</div><p>11-29 绍兴半马当天冲至 1.31（接近 Optimized 区间上沿），次日立即回落到 1.19。单日峰值 + 次日回落，这种"脉冲式"负荷比正常——说明恢复系统弹性好，<b>没有形成连续高压区</b>。下周继续训练时不用额外加休息日。</p></div>
 </section>
 
@@ -184,26 +184,26 @@ mk('chart-dist', {
 });
 
 mk('chart-sleep', {
-  xAxis: { type: 'category', data: ['11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
   yAxis: { type: 'value', name: '分钟', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
   legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
   series: [
-    { name: '浅睡', type: 'bar', stack: 's', data: [328,310,228], itemStyle: { color: '#3d9bff' }, barWidth: 28 },
-    { name: 'REM', type: 'bar', stack: 's', data: [53,82,113], itemStyle: { color: '#22c39a' } },
-    { name: '深睡', type: 'bar', stack: 's', data: [57,40,98], itemStyle: { color: '#f9b24a', borderRadius: [3,3,0,0] } }
+    { name: '浅睡', type: 'bar', stack: 's', data: [257,305,262,286,328,310,228], itemStyle: { color: '#3d9bff' }, barWidth: 20 },
+    { name: 'REM', type: 'bar', stack: 's', data: [149,78,122,91,53,82,113], itemStyle: { color: '#22c39a' } },
+    { name: '深睡', type: 'bar', stack: 's', data: [61,73,84,56,57,40,98], itemStyle: { color: '#f9b24a', borderRadius: [3,3,0,0] } }
   ]
 });
 
 mk('chart-hrv', {
-  xAxis: { type: 'category', data: ['11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'ms', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  series: [{ type: 'line', smooth: true, data: [113,106,106], symbolSize: 10, itemStyle: { color: '#3d9bff' }, areaStyle: { color: new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'rgba(61,155,255,0.35)'},{offset:1,color:'rgba(61,155,255,0)'}]) }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [{ yAxis: 101, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '基线', color: '#7a8398', fontSize: 10 } }] } }]
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  yAxis: { type: 'value', name: 'ms', min: 90, max: 125, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
+  series: [{ type: 'line', smooth: true, data: [99,120,110,100,113,106,106], symbolSize: 10, itemStyle: { color: '#3d9bff' }, areaStyle: { color: new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'rgba(61,155,255,0.35)'},{offset:1,color:'rgba(61,155,255,0)'}]) }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [{ yAxis: 101, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '基线 101', color: '#7a8398', fontSize: 10 } }] } }]
 });
 
 mk('chart-rhr', {
-  xAxis: { type: 'category', data: ['11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
   yAxis: { type: 'value', name: 'bpm', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } }, min: 40, max: 48 },
-  series: [{ type: 'line', smooth: true, data: [44,42,45], symbolSize: 10, itemStyle: { color: '#22c39a' }, lineStyle: { width: 2.5 } }]
+  series: [{ type: 'line', smooth: true, data: [44,46,47,44,44,42,45], symbolSize: 10, itemStyle: { color: '#22c39a' }, lineStyle: { width: 2.5 } }]
 });
 
 var load = echarts.init(document.getElementById('chart-load'), 'dark');
@@ -211,15 +211,15 @@ load.setOption(Object.assign({}, base, {
   grid: { left: 50, right: 55, top: 36, bottom: 34 },
   tooltip: { trigger: 'axis', backgroundColor: '#1e2536', borderColor: '#2a3247', textStyle: { color: '#e8ecf4' } },
   legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
-  xAxis: { type: 'category', data: ['11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
   yAxis: [
     { type: 'value', name: 'Load', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
     { type: 'value', name: 'Load Ratio', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11, formatter: '{value}x' }, splitLine: { show: false }, min: 0.6, max: 1.6 }
   ],
   series: [
-    { name: 'STL', type: 'bar', data: [51,87,79], itemStyle: { color: '#3d9bff', borderRadius: [3,3,0,0] }, barWidth: 20 },
-    { name: 'LTL', type: 'bar', data: [61,66,66], itemStyle: { color: '#22c39a', borderRadius: [3,3,0,0] }, barWidth: 14 },
-    { name: 'Load Ratio', type: 'line', yAxisIndex: 1, smooth: true, data: [0.83,1.31,1.19], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2 }, markLine: { symbol: 'none', data: [{ yAxis: 1.0, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '1.0', color: '#7a8398', fontSize: 10 } }] } }
+    { name: 'STL', type: 'bar', data: [55,68,58,56,51,87,79], itemStyle: { color: '#3d9bff', borderRadius: [3,3,0,0] }, barWidth: 20 },
+    { name: 'LTL', type: 'bar', data: [62,64,62,62,61,66,66], itemStyle: { color: '#22c39a', borderRadius: [3,3,0,0] }, barWidth: 14 },
+    { name: 'Load Ratio', type: 'line', yAxisIndex: 1, smooth: true, data: [0.88,1.06,0.93,0.90,0.83,1.31,1.19], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2 }, markLine: { symbol: 'none', data: [{ yAxis: 1.0, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '1.0', color: '#7a8398', fontSize: 10 } }] } }
   ]
 }));
 window.addEventListener('resize', function(){ load.resize(); });
