@@ -14,42 +14,42 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
 <style>
 :root {
-  --bg: #0f1420; --bg2: #171d2c; --bg3: #1e2536;
-  --ink: #e8ecf4; --ink-dim: #b8c0d0; --muted: #7a8398; --rule: #2a3247;
-  --accent: #3d9bff; --accent2: #22c39a; --danger: #ff6b6b; --warn: #f9b24a;
+  --bg: #f7f8fa; --bg2: #ffffff; --bg3: #eef1f5;
+  --ink: #1f2630; --ink-dim: #4a5568; --muted: #8a93a3; --rule: #e2e7ee;
+  --accent: #2f7fd9; --accent2: #0ea477; --danger: #e05656; --warn: #e8992e;
   --radius: 10px; --radius-lg: 16px;
-  --shadow: 0 2px 12px rgba(0,0,0,0.25);
+  --shadow: 0 2px 12px rgba(31,38,48,0.10);
 }
 html, body { background: var(--bg); color: var(--ink); font-family: 'Work Sans', 'PingFang SC', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
-body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 20% 0%, rgba(61,155,255,0.10), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(34,195,154,0.08), transparent 55%); }
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 20% 0%, rgba(47,127,217,0.10), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(14,164,119,0.08), transparent 55%); }
 .wrap { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
 .back-home { display: inline-block; margin-bottom: 20px; font-size: 12px; color: var(--muted); text-decoration: none; letter-spacing: 0.05em; }
 .back-home:hover { color: var(--accent); }
-.hero { padding: 40px; border-radius: var(--radius-lg); margin-bottom: 40px; background: linear-gradient(135deg, rgba(61,155,255,0.12), rgba(34,195,154,0.08)); border: 1px solid var(--rule); }
+.hero { padding: 40px; border-radius: var(--radius-lg); margin-bottom: 40px; background: linear-gradient(135deg, rgba(47,127,217,0.12), rgba(14,164,119,0.08)); border: 1px solid var(--rule); }
 .hero-label { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
 .hero h1 { font-size: 34px; font-weight: 700; line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
 .hero .sub { color: var(--muted); font-size: 14px; }
 .hero .period { color: var(--accent2); font-weight: 600; }
-.badge { display: inline-block; font-size: 11px; padding: 2px 10px; border-radius: 999px; color: var(--accent2); background: rgba(34,195,154,0.14); margin-top: 10px; letter-spacing: 0.04em; }
-.badge.warn { color: var(--warn); background: rgba(249,178,74,0.14); }
+.badge { display: inline-block; font-size: 11px; padding: 2px 10px; border-radius: 999px; color: var(--accent2); background: rgba(14,164,119,0.14); margin-top: 10px; letter-spacing: 0.04em; }
+.badge.warn { color: var(--warn); background: rgba(232,153,46,0.14); }
 section { margin-bottom: 48px; }
 .section-title { font-size: 20px; font-weight: 700; margin-bottom: 6px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 10px; }
 .section-title .num { color: var(--accent); font-size: 14px; font-weight: 400; min-width: 28px; }
 .section-desc { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
 .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 24px; }
-.kpi-card { background: rgba(23,29,44,0.7); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 20px; backdrop-filter: blur(8px); }
+.kpi-card { background: rgba(255,255,255,0.9); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 20px; backdrop-filter: blur(8px); }
 .kpi-label { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
 .kpi-value { font-size: 28px; font-weight: 700; color: var(--ink); line-height: 1; }
 .kpi-unit { font-size: 12px; color: var(--muted); margin-left: 4px; font-weight: 400; }
 .kpi-sub { font-size: 11px; color: var(--ink-dim); margin-top: 8px; }
 .kpi-card.accent .kpi-value { color: var(--accent); }
 .kpi-card.accent2 .kpi-value { color: var(--accent2); }
-.chart-figure { background: rgba(23,29,44,0.7); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px 20px 12px; margin-bottom: 16px; }
+.chart-figure { background: rgba(255,255,255,0.9); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px 20px 12px; margin-bottom: 16px; }
 .chart-figure figcaption { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
 .chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-.insight { background: rgba(61,155,255,0.06); border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin-bottom: 12px; }
-.insight.warn { background: rgba(249,178,74,0.06); border-left-color: var(--warn); }
-.insight.recover { background: rgba(34,195,154,0.06); border-left-color: var(--accent2); }
+.insight { background: rgba(47,127,217,0.06); border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin-bottom: 12px; }
+.insight.warn { background: rgba(232,153,46,0.06); border-left-color: var(--warn); }
+.insight.recover { background: rgba(14,164,119,0.06); border-left-color: var(--accent2); }
 .insight-title { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
 .insight p { color: var(--ink-dim); font-size: 13px; line-height: 1.6; }
 .insight b { color: var(--ink); font-weight: 600; }
@@ -58,10 +58,10 @@ section { margin-bottom: 48px; }
 .run-item:last-child { border-bottom: none; }
 .run-date { color: var(--muted); font-size: 11px; }
 .run-main { color: var(--ink); }
-.run-main .tag { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 3px; color: var(--accent); background: rgba(61,155,255,0.12); margin-right: 6px; }
-.run-main .tag.out { color: var(--accent2); background: rgba(34,195,154,0.12); }
-.run-main .tag.inter { color: var(--warn); background: rgba(249,178,74,0.12); }
-.run-main .tag.easy { color: #9b9bc2; background: rgba(155,155,194,0.12); }
+.run-main .tag { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 3px; color: var(--accent); background: rgba(47,127,217,0.12); margin-right: 6px; }
+.run-main .tag.out { color: var(--accent2); background: rgba(14,164,119,0.12); }
+.run-main .tag.inter { color: var(--warn); background: rgba(232,153,46,0.12); }
+.run-main .tag.easy { color: #6b6b9e; background: rgba(107,107,158,0.12); }
 .run-pace { font-weight: 700; color: var(--ink); text-align: right; min-width: 80px; }
 .run-hr { color: var(--muted); text-align: right; min-width: 60px; }
 .run-dist { color: var(--ink-dim); text-align: right; min-width: 70px; }
@@ -173,86 +173,86 @@ footer .sig { letter-spacing: 0.1em; }
 
 </div>
 <script>
-var base = { backgroundColor: 'transparent', textStyle: { color: '#b8c0d0', fontFamily: 'inherit' } };
+var base = { backgroundColor: 'transparent', textStyle: { color: '#4a5568', fontFamily: 'inherit' } };
 function mk(divId, opt) {
-  var c = echarts.init(document.getElementById(divId), 'dark');
-  var merged = Object.assign({}, base, { grid: { left: 50, right: 20, top: 36, bottom: 34 }, tooltip: { trigger: 'axis', backgroundColor: '#1e2536', borderColor: '#2a3247', textStyle: { color: '#e8ecf4' } } }, opt);
+  var c = echarts.init(document.getElementById(divId));
+  var merged = Object.assign({}, base, { grid: { left: 50, right: 20, top: 36, bottom: 34 }, tooltip: { trigger: 'axis', backgroundColor: '#ffffff', borderColor: '#e2e7ee', textStyle: { color: '#1f2630' } } }, opt);
   c.setOption(merged); return c;
 }
 
 mk('chart-pace', {
-  xAxis: { type: 'category', data: ['一 12-01','二 12-02','三 12-03','四 12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'min/km', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } }, inverse: true, min: 4.0, max: 6.5 },
-  series: [{ type: 'line', smooth: true, data: [4.77,5.52,6.07,null], symbolSize: 8, itemStyle: { color: function(p){ return p.dataIndex===0 ? '#22c39a' : p.dataIndex===2 ? '#f9b24a' : '#3d9bff'; } }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [{ yAxis: 3.75, lineStyle: { color: '#f9b24a', type: 'dashed', width: 1.5 }, label: { formatter: 'LT 3:45', color: '#f9b24a', fontSize: 10 } }] } }]
+  xAxis: { type: 'category', data: ['一 12-01','二 12-02','三 12-03','四 12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'min/km', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } }, inverse: true, min: 4.0, max: 6.5 },
+  series: [{ type: 'line', smooth: true, data: [4.77,5.52,6.07,null], symbolSize: 8, itemStyle: { color: function(p){ return p.dataIndex===0 ? '#0ea477' : p.dataIndex===2 ? '#e8992e' : '#2f7fd9'; } }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [{ yAxis: 3.75, lineStyle: { color: '#e8992e', type: 'dashed', width: 1.5 }, label: { formatter: 'LT 3:45', color: '#e8992e', fontSize: 10 } }] } }]
 });
 
 mk('chart-dist', {
-  xAxis: { type: 'category', data: ['一 12-01','二 12-02','三 12-03','四 12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'km', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  series: [{ type: 'bar', data: [5.21,5.20,9.79,0], itemStyle: { color: function(p){ var v=p.value; if(v===0) return '#2a3247'; return v>9 ? '#f9b24a' : v<5.5 ? '#3d9bff' : '#22c39a'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
+  xAxis: { type: 'category', data: ['一 12-01','二 12-02','三 12-03','四 12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'km', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  series: [{ type: 'bar', data: [5.21,5.20,9.79,0], itemStyle: { color: function(p){ var v=p.value; if(v===0) return '#e2e7ee'; return v>9 ? '#e8992e' : v<5.5 ? '#2f7fd9' : '#0ea477'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
 });
 
 mk('chart-sleep', {
-  xAxis: { type: 'category', data: ['一 12-01','二 12-02','三 12-03','四 12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: '分钟', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  xAxis: { type: 'category', data: ['一 12-01','二 12-02','三 12-03','四 12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: '分钟', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  legend: { top: -8, right: 0, textStyle: { color: '#8a93a3', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
   series: [
-    { name: '浅睡', type: 'bar', stack: 's', data: [305,331,269,233], itemStyle: { color: '#3d9bff' }, barWidth: 28 },
-    { name: 'REM', type: 'bar', stack: 's', data: [94,67,102,142], itemStyle: { color: '#22c39a' } },
-    { name: '深睡', type: 'bar', stack: 's', data: [62,51,56,94], itemStyle: { color: '#f9b24a', borderRadius: [3,3,0,0] } }
+    { name: '浅睡', type: 'bar', stack: 's', data: [305,331,269,233], itemStyle: { color: '#2f7fd9' }, barWidth: 28 },
+    { name: 'REM', type: 'bar', stack: 's', data: [94,67,102,142], itemStyle: { color: '#0ea477' } },
+    { name: '深睡', type: 'bar', stack: 's', data: [62,51,56,94], itemStyle: { color: '#e8992e', borderRadius: [3,3,0,0] } }
   ]
 });
 
 mk('chart-hrv', {
-  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'ms', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  series: [{ type: 'line', smooth: true, data: [115,94,109,106], symbolSize: 10, itemStyle: { color: function(p){ return p.dataIndex===1 ? '#f9b24a' : '#3d9bff'; } }, areaStyle: { color: new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'rgba(61,155,255,0.35)'},{offset:1,color:'rgba(61,155,255,0)'}]) }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [
-      { yAxis: 103, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '基线', color: '#7a8398', fontSize: 10 } },
-      { yAxis: 112, lineStyle: { color: '#22c39a', type: 'dashed', width: 1 }, label: { formatter: 'Normal+', color: '#22c39a', fontSize: 10, position: 'end' } },
-      { yAxis: 93, lineStyle: { color: '#f9b24a', type: 'dashed', width: 1 }, label: { formatter: 'Normal-', color: '#f9b24a', fontSize: 10, position: 'end' } }
+  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'ms', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  series: [{ type: 'line', smooth: true, data: [115,94,109,106], symbolSize: 10, itemStyle: { color: function(p){ return p.dataIndex===1 ? '#e8992e' : '#2f7fd9'; } }, areaStyle: { color: new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'rgba(47,127,217,0.35)'},{offset:1,color:'rgba(47,127,217,0)'}]) }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [
+      { yAxis: 103, lineStyle: { color: '#8a93a3', type: 'dashed', width: 1 }, label: { formatter: '基线', color: '#8a93a3', fontSize: 10 } },
+      { yAxis: 112, lineStyle: { color: '#0ea477', type: 'dashed', width: 1 }, label: { formatter: 'Normal+', color: '#0ea477', fontSize: 10, position: 'end' } },
+      { yAxis: 93, lineStyle: { color: '#e8992e', type: 'dashed', width: 1 }, label: { formatter: 'Normal-', color: '#e8992e', fontSize: 10, position: 'end' } }
   ] } }]
 });
 
 mk('chart-rhr', {
-  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'bpm', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } }, min: 40, max: 48 },
-  series: [{ type: 'line', smooth: true, data: [44,43,44,44], symbolSize: 10, itemStyle: { color: '#22c39a' }, lineStyle: { width: 2.5 } }]
+  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'bpm', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } }, min: 40, max: 48 },
+  series: [{ type: 'line', smooth: true, data: [44,43,44,44], symbolSize: 10, itemStyle: { color: '#0ea477' }, lineStyle: { width: 2.5 } }]
 });
 
 mk('chart-stress', {
-  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'avg', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  series: [{ type: 'bar', data: [27,27,29,16], itemStyle: { color: function(p){ var v=[27,27,29,16][p.dataIndex]; return v>30 ? '#f9b24a' : v>25 ? '#3d9bff' : '#22c39a'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
+  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'avg', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  series: [{ type: 'bar', data: [27,27,29,16], itemStyle: { color: function(p){ var v=[27,27,29,16][p.dataIndex]; return v>30 ? '#e8992e' : v>25 ? '#2f7fd9' : '#0ea477'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
 });
 
-var load = echarts.init(document.getElementById('chart-load'), 'dark');
+var load = echarts.init(document.getElementById('chart-load'));
 load.setOption(Object.assign({}, base, {
   grid: { left: 50, right: 55, top: 36, bottom: 34 },
-  tooltip: { trigger: 'axis', backgroundColor: '#1e2536', borderColor: '#2a3247', textStyle: { color: '#e8ecf4' } },
-  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
-  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  tooltip: { trigger: 'axis', backgroundColor: '#ffffff', borderColor: '#e2e7ee', textStyle: { color: '#1f2630' } },
+  legend: { top: -8, right: 0, textStyle: { color: '#8a93a3', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
   yAxis: [
-    { type: 'value', name: 'Load', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-    { type: 'value', name: 'Load Ratio', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11, formatter: '{value}x' }, splitLine: { show: false }, min: 0.6, max: 1.5 }
+    { type: 'value', name: 'Load', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+    { type: 'value', name: 'Load Ratio', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11, formatter: '{value}x' }, splitLine: { show: false }, min: 0.6, max: 1.5 }
   ],
   series: [
-    { name: 'STL', type: 'bar', data: [72,66,83,71], itemStyle: { color: '#3d9bff', borderRadius: [3,3,0,0] }, barWidth: 20 },
-    { name: 'LTL', type: 'bar', data: [65,64,67,65], itemStyle: { color: '#22c39a', borderRadius: [3,3,0,0] }, barWidth: 14 },
-    { name: 'Load Ratio', type: 'line', yAxisIndex: 1, smooth: true, data: [1.10,1.03,1.23,1.09], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2 }, markLine: { symbol: 'none', data: [{ yAxis: 1.0, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '1.0', color: '#7a8398', fontSize: 10 } }] } }
+    { name: 'STL', type: 'bar', data: [72,66,83,71], itemStyle: { color: '#2f7fd9', borderRadius: [3,3,0,0] }, barWidth: 20 },
+    { name: 'LTL', type: 'bar', data: [65,64,67,65], itemStyle: { color: '#0ea477', borderRadius: [3,3,0,0] }, barWidth: 14 },
+    { name: 'Load Ratio', type: 'line', yAxisIndex: 1, smooth: true, data: [1.10,1.03,1.23,1.09], symbolSize: 8, itemStyle: { color: '#e8992e' }, lineStyle: { width: 2.2 }, markLine: { symbol: 'none', data: [{ yAxis: 1.0, lineStyle: { color: '#8a93a3', type: 'dashed', width: 1 }, label: { formatter: '1.0', color: '#8a93a3', fontSize: 10 } }] } }
   ]
 }));
 window.addEventListener('resize', function(){ load.resize(); });
 
 var weight = mk('chart-weight', {
-  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04','12-05','12-06','12-07'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  xAxis: { type: 'category', data: ['12-01','12-02','12-03','12-04','12-05','12-06','12-07'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
   yAxis: [
-    { type: 'value', name: 'kg', min: 64, max: 68, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-    { type: 'value', name: '%', min: 16, max: 19, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { show: false } }
+    { type: 'value', name: 'kg', min: 64, max: 68, nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+    { type: 'value', name: '%', min: 16, max: 19, nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { show: false } }
   ],
-  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  legend: { top: -8, right: 0, textStyle: { color: '#8a93a3', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
   series: [
-    { name: '体重 kg', type: 'line', smooth: true, yAxisIndex: 0, data: [66.35,66.10,66.30,65.20,null,null,null], symbolSize: 8, itemStyle: { color: '#3d9bff' }, lineStyle: { width: 2.5 }, connectNulls: false, markPoint: { data: [{ type: 'min', itemStyle: { color: '#22c39a' }, label: { fontSize: 10, formatter: '{c}' } }] } },
-    { name: '体脂率 %', type: 'line', smooth: true, yAxisIndex: 1, data: [17.4,17.4,17.6,16.8,null,null,null], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2, type: 'dashed' }, connectNulls: false }
+    { name: '体重 kg', type: 'line', smooth: true, yAxisIndex: 0, data: [66.35,66.10,66.30,65.20,null,null,null], symbolSize: 8, itemStyle: { color: '#2f7fd9' }, lineStyle: { width: 2.5 }, connectNulls: false, markPoint: { data: [{ type: 'min', itemStyle: { color: '#0ea477' }, label: { fontSize: 10, formatter: '{c}' } }] } },
+    { name: '体脂率 %', type: 'line', smooth: true, yAxisIndex: 1, data: [17.4,17.4,17.6,16.8,null,null,null], symbolSize: 8, itemStyle: { color: '#e8992e' }, lineStyle: { width: 2.2, type: 'dashed' }, connectNulls: false }
   ]
 });
 window.addEventListener('resize', function(){ weight.resize(); });
