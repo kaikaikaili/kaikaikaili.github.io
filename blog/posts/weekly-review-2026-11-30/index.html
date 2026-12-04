@@ -14,41 +14,41 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
 <style>
 :root {
-  --bg: #0f1420; --bg2: #171d2c; --bg3: #1e2536;
-  --ink: #e8ecf4; --ink-dim: #b8c0d0; --muted: #7a8398; --rule: #2a3247;
-  --accent: #3d9bff; --accent2: #22c39a; --danger: #ff6b6b; --warn: #f9b24a;
+  --bg: #f7f8fa; --bg2: #ffffff; --bg3: #eef1f5;
+  --ink: #1f2630; --ink-dim: #4a5568; --muted: #8a93a3; --rule: #e2e7ee;
+  --accent: #2f7fd9; --accent2: #0ea477; --danger: #e05656; --warn: #e8992e;
   --radius: 10px; --radius-lg: 16px;
-  --shadow: 0 2px 12px rgba(0,0,0,0.25);
+  --shadow: 0 2px 12px rgba(31,38,48,0.10);
 }
 html, body { background: var(--bg); color: var(--ink); font-family: 'Work Sans', 'PingFang SC', system-ui, sans-serif; font-size: 15px; line-height: 1.7; }
-body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 20% 0%, rgba(61,155,255,0.10), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(34,195,154,0.08), transparent 55%); }
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 20% 0%, rgba(47,127,217,0.10), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(14,164,119,0.08), transparent 55%); }
 .wrap { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
 .back-home { display: inline-block; margin-bottom: 20px; font-size: 12px; color: var(--muted); text-decoration: none; letter-spacing: 0.05em; }
 .back-home:hover { color: var(--accent); }
-.hero { padding: 40px; border-radius: var(--radius-lg); margin-bottom: 40px; background: linear-gradient(135deg, rgba(61,155,255,0.12), rgba(34,195,154,0.08)); border: 1px solid var(--rule); }
+.hero { padding: 40px; border-radius: var(--radius-lg); margin-bottom: 40px; background: linear-gradient(135deg, rgba(47,127,217,0.12), rgba(14,164,119,0.08)); border: 1px solid var(--rule); }
 .hero-label { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
 .hero h1 { font-size: 34px; font-weight: 700; line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
 .hero .sub { color: var(--muted); font-size: 14px; }
 .hero .period { color: var(--accent2); font-weight: 600; }
-.badge { display: inline-block; font-size: 11px; padding: 2px 10px; border-radius: 999px; color: var(--accent2); background: rgba(34,195,154,0.14); margin-top: 10px; letter-spacing: 0.04em; }
+.badge { display: inline-block; font-size: 11px; padding: 2px 10px; border-radius: 999px; color: var(--accent2); background: rgba(14,164,119,0.14); margin-top: 10px; letter-spacing: 0.04em; }
 section { margin-bottom: 48px; }
 .section-title { font-size: 20px; font-weight: 700; margin-bottom: 6px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 10px; }
 .section-title .num { color: var(--accent); font-size: 14px; font-weight: 400; min-width: 28px; }
 .section-desc { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
 .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 24px; }
-.kpi-card { background: rgba(23,29,44,0.7); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 20px; backdrop-filter: blur(8px); }
+.kpi-card { background: rgba(255,255,255,0.9); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 20px; backdrop-filter: blur(8px); }
 .kpi-label { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
 .kpi-value { font-size: 28px; font-weight: 700; color: var(--ink); line-height: 1; }
 .kpi-unit { font-size: 12px; color: var(--muted); margin-left: 4px; font-weight: 400; }
 .kpi-sub { font-size: 11px; color: var(--ink-dim); margin-top: 8px; }
 .kpi-card.accent .kpi-value { color: var(--accent); }
 .kpi-card.accent2 .kpi-value { color: var(--accent2); }
-.chart-figure { background: rgba(23,29,44,0.7); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px 20px 12px; margin-bottom: 16px; }
+.chart-figure { background: rgba(255,255,255,0.9); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px 20px 12px; margin-bottom: 16px; }
 .chart-figure figcaption { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
 .chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-.insight { background: rgba(61,155,255,0.06); border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin-bottom: 12px; }
-.insight.warn { background: rgba(249,178,74,0.06); border-left-color: var(--warn); }
-.insight.recover { background: rgba(34,195,154,0.06); border-left-color: var(--accent2); }
+.insight { background: rgba(47,127,217,0.06); border-left: 3px solid var(--accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 18px; margin-bottom: 12px; }
+.insight.warn { background: rgba(232,153,46,0.06); border-left-color: var(--warn); }
+.insight.recover { background: rgba(14,164,119,0.06); border-left-color: var(--accent2); }
 .insight-title { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
 .insight p { color: var(--ink-dim); font-size: 13px; line-height: 1.6; }
 .insight b { color: var(--ink); font-weight: 600; }
@@ -57,10 +57,10 @@ section { margin-bottom: 48px; }
 .run-item:last-child { border-bottom: none; }
 .run-date { color: var(--muted); font-size: 11px; }
 .run-main { color: var(--ink); }
-.run-main .tag { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 3px; color: var(--accent); background: rgba(61,155,255,0.12); margin-right: 6px; }
-.run-main .tag.out { color: var(--accent2); background: rgba(34,195,154,0.12); }
-.run-main .tag.easy { color: #9b9bc2; background: rgba(155,155,194,0.12); }
-.run-main .tag.tap { color: var(--warn); background: rgba(249,178,74,0.12); }
+.run-main .tag { display: inline-block; font-size: 10px; padding: 1px 6px; border-radius: 3px; color: var(--accent); background: rgba(47,127,217,0.12); margin-right: 6px; }
+.run-main .tag.out { color: var(--accent2); background: rgba(14,164,119,0.12); }
+.run-main .tag.easy { color: #6b6b9e; background: rgba(107,107,158,0.12); }
+.run-main .tag.tap { color: var(--warn); background: rgba(232,153,46,0.12); }
 .run-pace { font-weight: 700; color: var(--ink); text-align: right; min-width: 80px; }
 .run-hr { color: var(--muted); text-align: right; min-width: 60px; }
 .run-dist { color: var(--ink-dim); text-align: right; min-width: 70px; }
@@ -109,7 +109,7 @@ footer .sig { letter-spacing: 0.1em; }
     <li class="run-item"><span class="run-date">二 11-25</span><span class="run-main"><span class="tag inter">激活</span>场地 赛前激活 3×1km · 热身 + 组间歇 · 9.34km</span><span class="run-pace">5:01</span><span class="run-hr">145</span><span class="run-dist">9.34 km</span></li>
     <li class="run-item"><span class="run-date">三 11-26</span><span class="rest-day">— 完全休息 · 赛前最后一天 taper</span></li>
     <li class="run-item"><span class="run-date">四 11-27</span><span class="run-main"><span class="tag out">路跑</span>南京 5.42km @ 4:54</span><span class="run-pace">4:54</span><span class="run-hr">139</span><span class="run-dist">5.42 km</span></li>
-    <li class="run-item"><span class="run-date">四 11-27</span><span class="run-main"><span class="tag" style="color:#9b8c2e;background:rgba(253,216,78,0.12)">骑行</span>通勤 · 南京 6.67km @ 17.2 km/h</span><span class="run-pace">—</span><span class="run-hr">112</span><span class="run-dist">6.67 km</span></li>
+    <li class="run-item"><span class="run-date">四 11-27</span><span class="run-main"><span class="tag" style="color:#8a7420;background:rgba(232,153,46,0.12)">骑行</span>通勤 · 南京 6.67km @ 17.2 km/h</span><span class="run-pace">—</span><span class="run-hr">112</span><span class="run-dist">6.67 km</span></li>
     <li class="run-item"><span class="run-date">五 11-28</span><span class="run-main"><span class="tag easy">路跑</span>绍兴抵达 · 3km 放松慢跑</span><span class="run-pace">5:15</span><span class="run-hr">129</span><span class="run-dist">3.01 km</span></li>
     <li class="run-item"><span class="run-date">六 11-29</span><span class="run-main"><span class="tag out">★ 核心课</span>绍兴迪荡湖 21.33km @ 3:50 · 1h22</span><span class="run-pace">3:50</span><span class="run-hr">167</span><span class="run-dist">21.33 km</span></li>
     <li class="run-item"><span class="run-date">日 11-30</span><span class="run-main"><span class="tag">场地</span>5km 过渡跑 · 绍兴后缓过来</span><span class="run-pace">5:23</span><span class="run-hr">132</span><span class="run-dist">5.20 km</span></li>
@@ -164,76 +164,76 @@ footer .sig { letter-spacing: 0.1em; }
 
 </div>
 <script>
-var base = { backgroundColor: 'transparent', textStyle: { color: '#b8c0d0', fontFamily: 'inherit' } };
+var base = { backgroundColor: 'transparent', textStyle: { color: '#4a5568', fontFamily: 'inherit' } };
 function mk(divId, opt) {
-  var c = echarts.init(document.getElementById(divId), 'dark');
-  var merged = Object.assign({}, base, { grid: { left: 50, right: 20, top: 36, bottom: 34 }, tooltip: { trigger: 'axis', backgroundColor: '#1e2536', borderColor: '#2a3247', textStyle: { color: '#e8ecf4' } } }, opt);
+  var c = echarts.init(document.getElementById(divId));
+  var merged = Object.assign({}, base, { grid: { left: 50, right: 20, top: 36, bottom: 34 }, tooltip: { trigger: 'axis', backgroundColor: '#ffffff', borderColor: '#e2e7ee', textStyle: { color: '#1f2630' } } }, opt);
   c.setOption(merged); return c;
 }
 
 mk('chart-pace', {
-  xAxis: { type: 'category', data: ['一','二','三','四','五','六','日'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'min/km', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } }, inverse: true, min: 3.5, max: 6 },
-  series: [{ type: 'line', smooth: true, data: [4.91,5.01,null,4.91,5.23,3.83,5.38], symbolSize: 8, itemStyle: { color: function(p){ return p.dataIndex===5 ? '#22c39a' : p.dataIndex===1 ? '#f9b24a' : '#3d9bff'; } }, lineStyle: { width: 2.5 }, connectNulls: false, markLine: { symbol: 'none', data: [{ yAxis: 3.75, lineStyle: { color: '#f9b24a', type: 'dashed', width: 1.5 }, label: { formatter: 'LT 3:45', color: '#f9b24a', fontSize: 10 } }] } }]
+  xAxis: { type: 'category', data: ['一','二','三','四','五','六','日'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'min/km', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } }, inverse: true, min: 3.5, max: 6 },
+  series: [{ type: 'line', smooth: true, data: [4.91,5.01,null,4.91,5.23,3.83,5.38], symbolSize: 8, itemStyle: { color: function(p){ return p.dataIndex===5 ? '#0ea477' : p.dataIndex===1 ? '#e8992e' : '#2f7fd9'; } }, lineStyle: { width: 2.5 }, connectNulls: false, markLine: { symbol: 'none', data: [{ yAxis: 3.75, lineStyle: { color: '#e8992e', type: 'dashed', width: 1.5 }, label: { formatter: 'LT 3:45', color: '#e8992e', fontSize: 10 } }] } }]
 });
 
 mk('chart-dist', {
-  xAxis: { type: 'category', data: ['一','二','三','四','五','六','日'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'km', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  series: [{ type: 'bar', data: [5.20,9.34,0,12.09,3.01,21.33,5.20], itemStyle: { color: function(p){ var v=p.value; if(v===0) return '#2a3247'; if(v===21.33) return '#22c39a'; if(v===9.34) return '#f9b24a'; if(v===12.09) return '#9b8c2e'; return '#3d9bff'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
+  xAxis: { type: 'category', data: ['一','二','三','四','五','六','日'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'km', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  series: [{ type: 'bar', data: [5.20,9.34,0,12.09,3.01,21.33,5.20], itemStyle: { color: function(p){ var v=p.value; if(v===0) return '#e2e7ee'; if(v===21.33) return '#0ea477'; if(v===9.34) return '#e8992e'; if(v===12.09) return '#8a7420'; return '#2f7fd9'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
 });
 
 mk('chart-sleep', {
-  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: '分钟', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: '分钟', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  legend: { top: -8, right: 0, textStyle: { color: '#8a93a3', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
   series: [
-    { name: '浅睡', type: 'bar', stack: 's', data: [257,305,262,286,328,310,228], itemStyle: { color: '#3d9bff' }, barWidth: 20 },
-    { name: 'REM', type: 'bar', stack: 's', data: [149,78,122,91,53,82,113], itemStyle: { color: '#22c39a' } },
-    { name: '深睡', type: 'bar', stack: 's', data: [61,73,84,56,57,40,98], itemStyle: { color: '#f9b24a', borderRadius: [3,3,0,0] } }
+    { name: '浅睡', type: 'bar', stack: 's', data: [257,305,262,286,328,310,228], itemStyle: { color: '#2f7fd9' }, barWidth: 20 },
+    { name: 'REM', type: 'bar', stack: 's', data: [149,78,122,91,53,82,113], itemStyle: { color: '#0ea477' } },
+    { name: '深睡', type: 'bar', stack: 's', data: [61,73,84,56,57,40,98], itemStyle: { color: '#e8992e', borderRadius: [3,3,0,0] } }
   ]
 });
 
 mk('chart-hrv', {
-  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'ms', min: 90, max: 125, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-  series: [{ type: 'line', smooth: true, data: [99,120,110,100,113,106,106], symbolSize: 10, itemStyle: { color: '#3d9bff' }, areaStyle: { color: new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'rgba(61,155,255,0.35)'},{offset:1,color:'rgba(61,155,255,0)'}]) }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [{ yAxis: 101, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '基线 101', color: '#7a8398', fontSize: 10 } }] } }]
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'ms', min: 90, max: 125, nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+  series: [{ type: 'line', smooth: true, data: [99,120,110,100,113,106,106], symbolSize: 10, itemStyle: { color: '#2f7fd9' }, areaStyle: { color: new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'rgba(47,127,217,0.35)'},{offset:1,color:'rgba(47,127,217,0)'}]) }, lineStyle: { width: 2.5 }, markLine: { symbol: 'none', data: [{ yAxis: 101, lineStyle: { color: '#8a93a3', type: 'dashed', width: 1 }, label: { formatter: '基线 101', color: '#8a93a3', fontSize: 10 } }] } }]
 });
 
 mk('chart-rhr', {
-  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
-  yAxis: { type: 'value', name: 'bpm', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } }, min: 40, max: 48 },
-  series: [{ type: 'line', smooth: true, data: [44,46,47,44,44,42,45], symbolSize: 10, itemStyle: { color: '#22c39a' }, lineStyle: { width: 2.5 } }]
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
+  yAxis: { type: 'value', name: 'bpm', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } }, min: 40, max: 48 },
+  series: [{ type: 'line', smooth: true, data: [44,46,47,44,44,42,45], symbolSize: 10, itemStyle: { color: '#0ea477' }, lineStyle: { width: 2.5 } }]
 });
 
-var load = echarts.init(document.getElementById('chart-load'), 'dark');
+var load = echarts.init(document.getElementById('chart-load'));
 load.setOption(Object.assign({}, base, {
   grid: { left: 50, right: 55, top: 36, bottom: 34 },
-  tooltip: { trigger: 'axis', backgroundColor: '#1e2536', borderColor: '#2a3247', textStyle: { color: '#e8ecf4' } },
-  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
-  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  tooltip: { trigger: 'axis', backgroundColor: '#ffffff', borderColor: '#e2e7ee', textStyle: { color: '#1f2630' } },
+  legend: { top: -8, right: 0, textStyle: { color: '#8a93a3', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
   yAxis: [
-    { type: 'value', name: 'Load', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-    { type: 'value', name: 'Load Ratio', nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11, formatter: '{value}x' }, splitLine: { show: false }, min: 0.6, max: 1.6 }
+    { type: 'value', name: 'Load', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+    { type: 'value', name: 'Load Ratio', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11, formatter: '{value}x' }, splitLine: { show: false }, min: 0.6, max: 1.6 }
   ],
   series: [
-    { name: 'STL', type: 'bar', data: [55,68,58,56,51,87,79], itemStyle: { color: '#3d9bff', borderRadius: [3,3,0,0] }, barWidth: 20 },
-    { name: 'LTL', type: 'bar', data: [62,64,62,62,61,66,66], itemStyle: { color: '#22c39a', borderRadius: [3,3,0,0] }, barWidth: 14 },
-    { name: 'Load Ratio', type: 'line', yAxisIndex: 1, smooth: true, data: [0.88,1.06,0.93,0.90,0.83,1.31,1.19], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2 }, markLine: { symbol: 'none', data: [{ yAxis: 1.0, lineStyle: { color: '#7a8398', type: 'dashed', width: 1 }, label: { formatter: '1.0', color: '#7a8398', fontSize: 10 } }] } }
+    { name: 'STL', type: 'bar', data: [55,68,58,56,51,87,79], itemStyle: { color: '#2f7fd9', borderRadius: [3,3,0,0] }, barWidth: 20 },
+    { name: 'LTL', type: 'bar', data: [62,64,62,62,61,66,66], itemStyle: { color: '#0ea477', borderRadius: [3,3,0,0] }, barWidth: 14 },
+    { name: 'Load Ratio', type: 'line', yAxisIndex: 1, smooth: true, data: [0.88,1.06,0.93,0.90,0.83,1.31,1.19], symbolSize: 8, itemStyle: { color: '#e8992e' }, lineStyle: { width: 2.2 }, markLine: { symbol: 'none', data: [{ yAxis: 1.0, lineStyle: { color: '#8a93a3', type: 'dashed', width: 1 }, label: { formatter: '1.0', color: '#8a93a3', fontSize: 10 } }] } }
   ]
 }));
 window.addEventListener('resize', function(){ load.resize(); });
 
 var weight = mk('chart-weight', {
-  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
   yAxis: [
-    { type: 'value', name: 'kg', min: 64, max: 68, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
-    { type: 'value', name: '%', min: 16, max: 19, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { show: false } }
+    { type: 'value', name: 'kg', min: 64, max: 68, nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
+    { type: 'value', name: '%', min: 16, max: 19, nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { show: false } }
   ],
-  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  legend: { top: -8, right: 0, textStyle: { color: '#8a93a3', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
   series: [
-    { name: '体重 kg', type: 'line', smooth: true, yAxisIndex: 0, data: [66.30,66.70,66.30,66.65,65.50,null,66.20], symbolSize: 8, itemStyle: { color: '#3d9bff' }, lineStyle: { width: 2.5 }, connectNulls: false, markPoint: { data: [{ type: 'min', itemStyle: { color: '#22c39a' }, label: { fontSize: 10, formatter: '{c}' } }] } },
-    { name: '体脂率 %', type: 'line', smooth: true, yAxisIndex: 1, data: [17.6,17.8,17.6,17.8,17.0,null,17.5], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2, type: 'dashed' }, connectNulls: false }
+    { name: '体重 kg', type: 'line', smooth: true, yAxisIndex: 0, data: [66.30,66.70,66.30,66.65,65.50,null,66.20], symbolSize: 8, itemStyle: { color: '#2f7fd9' }, lineStyle: { width: 2.5 }, connectNulls: false, markPoint: { data: [{ type: 'min', itemStyle: { color: '#0ea477' }, label: { fontSize: 10, formatter: '{c}' } }] } },
+    { name: '体脂率 %', type: 'line', smooth: true, yAxisIndex: 1, data: [17.6,17.8,17.6,17.8,17.0,null,17.5], symbolSize: 8, itemStyle: { color: '#e8992e' }, lineStyle: { width: 2.2, type: 'dashed' }, connectNulls: false }
   ]
 });
 window.addEventListener('resize', function(){ weight.resize(); });
