@@ -63,16 +63,83 @@
             （U-Net MAE ↓ Corr ↑ / CSI 越高越好）。CSI@2 和 CSI@−1 分别对应强上升气流
             （w &gt; 2 m s<sup>-1</sup>）和下沉气流（w &lt; −1 m s<sup>-1</sup>）的事件检测能力。
         </p>
+        <div class="table-scroll">
         <table class="result-table">
-            <tr><th rowspan="2" style="width:12%">模型</th><th rowspan="2" style="width:12%">高度</th><th rowspan="2" style="width:12%">MAE (m s<sup>-1</sup>)</th><th rowspan="2" style="width:10%">相关系数</th><th colspan="2" style="text-align:center">FID / KL ↓</th><th rowspan="2" style="width:10%">CSI@2 上升</th><th rowspan="2" style="width:10%">CSI@−1 下沉</th></tr>
-            <tr><th>FID</th><th>KL</th></tr>
-            <tr><td rowspan="3"><strong>U-Net</strong></td><td>1.5 km</td><td><strong>0.202</strong></td><td>0.751</td><td>45.67</td><td>0.103</td><td>0.379</td><td>0.211</td></tr>
-            <tr><td>4.5 km</td><td><strong>0.191</strong></td><td><strong>0.894</strong></td><td>30.10</td><td>0.006</td><td><strong>0.643</strong></td><td>0.294</td></tr>
-            <tr><td>9.6 km</td><td>0.324</td><td>0.850</td><td>19.57</td><td>0.059</td><td>0.564</td><td>0.008</td></tr>
-            <tr><td rowspan="3">DDIM<br><small>(单样本)</small></td><td>1.5 km</td><td>0.256</td><td>0.641</td><td><strong>10.06</strong></td><td>0.002</td><td>0.335</td><td>0.198</td></tr>
-            <tr><td>4.5 km</td><td>0.246</td><td>0.844</td><td><strong>8.25</strong></td><td><strong>0.003</strong></td><td>0.534</td><td>0.251</td></tr>
-            <tr><td>9.6 km</td><td>0.532</td><td>0.740</td><td><strong>13.64</strong></td><td><strong>0.031</strong></td><td>0.407</td><td>0.063</td></tr>
+            <thead>
+            <tr>
+                <th rowspan="2">模型</th>
+                <th rowspan="2">高度</th>
+                <th rowspan="2">MAE<br><small>(m s<sup>-1</sup>)</small></th>
+                <th rowspan="2">相关系数</th>
+                <th colspan="2" class="th-group">分布保真度 ↓</th>
+                <th rowspan="2">CSI@2<br><small>上升</small></th>
+                <th rowspan="2">CSI@−1<br><small>下沉</small></th>
+            </tr>
+            <tr>
+                <th>FID</th>
+                <th>KL</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td rowspan="3" class="model-name">U-Net</td>
+                <td>1.5 km</td>
+                <td class="num">0.202</td>
+                <td class="num">0.751</td>
+                <td class="num">45.67</td>
+                <td class="num">0.103</td>
+                <td class="num">0.379</td>
+                <td class="num">0.211</td>
+            </tr>
+            <tr>
+                <td>4.5 km</td>
+                <td class="num best">0.191</td>
+                <td class="num best">0.894</td>
+                <td class="num">30.10</td>
+                <td class="num">0.006</td>
+                <td class="num best">0.643</td>
+                <td class="num">0.294</td>
+            </tr>
+            <tr>
+                <td>9.6 km</td>
+                <td class="num">0.324</td>
+                <td class="num">0.850</td>
+                <td class="num">19.57</td>
+                <td class="num">0.059</td>
+                <td class="num">0.564</td>
+                <td class="num">0.008</td>
+            </tr>
+            <tr>
+                <td rowspan="3" class="model-name">DDIM<small class="muted"><br/>(单样本)</small></td>
+                <td>1.5 km</td>
+                <td class="num">0.256</td>
+                <td class="num">0.641</td>
+                <td class="num best">10.06</td>
+                <td class="num best">0.002</td>
+                <td class="num">0.335</td>
+                <td class="num">0.198</td>
+            </tr>
+            <tr>
+                <td>4.5 km</td>
+                <td class="num">0.246</td>
+                <td class="num">0.844</td>
+                <td class="num best">8.25</td>
+                <td class="num best">0.003</td>
+                <td class="num">0.534</td>
+                <td class="num">0.251</td>
+            </tr>
+            <tr>
+                <td>9.6 km</td>
+                <td class="num">0.532</td>
+                <td class="num">0.740</td>
+                <td class="num best">13.64</td>
+                <td class="num best">0.031</td>
+                <td class="num">0.407</td>
+                <td class="num">0.063</td>
+            </tr>
+            </tbody>
         </table>
+        </div>
         <p>
             U-Net 在三个高度上均取得更低的 MAE 和更高的相关系数——
             在 4.5 km（降水结构最丰富的高度带）达到全柱最高的 <strong>R = 0.894</strong>、
