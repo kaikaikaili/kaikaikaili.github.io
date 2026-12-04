@@ -143,7 +143,20 @@ footer .sig { letter-spacing: 0.1em; }
 </section>
 
 <section>
-  <div class="section-title"><span class="num">05</span>小记</div>
+  <div class="section-title"><span class="num">05</span>体重 · 体脂（Fitdays 晨称）</div>
+  <div class="section-desc">来源：Fitdays 云 · welland 体脂秤 · 每日晨起空腹 · 11-29 比赛日无晨称</div>
+  <div class="kpi-grid">
+    <div class="kpi-card accent"><div class="kpi-label">平均晨重</div><div class="kpi-value">66.4</div><div class="kpi-unit">kg</div><div class="kpi-sub">有效 6 天 · 65.5–66.7 kg</div></div>
+    <div class="kpi-card accent2"><div class="kpi-label">体脂率</div><div class="kpi-value">17.0</div><div class="kpi-unit">% 起</div><div class="kpi-sub">区间 17.0–17.8 · 11-28 最低</div></div>
+    <div class="kpi-card"><div class="kpi-label">骨骼肌量</div><div class="kpi-value">29.1</div><div class="kpi-unit">kg</div><div class="kpi-sub">28.95–29.15 · 波动 < 0.3 kg</div></div>
+    <div class="kpi-card recover"><div class="kpi-label">内脏脂肪</div><div class="kpi-value">5</div><div class="kpi-sub">全周持平 · 健康区间</div></div>
+  </div>
+  <figure class="chart-figure"><figcaption>晨重与体脂率（体重 kg · 左轴 / 体脂率 % · 右轴）</figcaption><div id="chart-weight" style="width:100%;min-height:260px"></div></figure>
+  <div class="insight"><div class="insight-title">出差比赛周体重窄幅持平</div><p>南京 → 绍兴一周晨重 65.5–66.7 kg 波动，<b>11-28 赛前晨重 65.50 kg / 体脂 17.0%</b> 是周内最低——赛前自然减重，正常。周日赛后 66.20 kg 回升 0.7 kg 属糖原 + 水分恢复而非脂肪反弹（体脂率 17.5% 与周中持平）。骨骼肌全周 28.95–29.15 kg 稳定，21 km 大课没有掉肌肉。</p></div>
+</section>
+
+<section>
+  <div class="section-title"><span class="num">06</span>小记</div>
   <div class="insight"><div class="insight-title">绍兴迪荡湖是个好场地</div><p>环线 5.3km，湖边塑胶，周末游客不多但也不是完全封闭——跑 4 圈多正好 21km。配速 3:50 接近阈值但体感可控，2h 以内完赛不是问题。下次出差可以再安排一次。</p></div>
 </section>
 
@@ -210,6 +223,20 @@ load.setOption(Object.assign({}, base, {
   ]
 }));
 window.addEventListener('resize', function(){ load.resize(); });
+
+var weight = mk('chart-weight', {
+  xAxis: { type: 'category', data: ['11-24','11-25','11-26','11-27','11-28','11-29','11-30'], axisLabel: { color: '#7a8398', fontSize: 11 }, axisLine: { lineStyle: { color: '#2a3247' } } },
+  yAxis: [
+    { type: 'value', name: 'kg', min: 64, max: 68, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { lineStyle: { color: '#2a3247' } } },
+    { type: 'value', name: '%', min: 16, max: 19, nameTextStyle: { color: '#7a8398', fontSize: 10 }, axisLabel: { color: '#7a8398', fontSize: 11 }, splitLine: { show: false } }
+  ],
+  legend: { top: -8, right: 0, textStyle: { color: '#7a8398', fontSize: 11 }, itemWidth: 10, itemHeight: 10 },
+  series: [
+    { name: '体重 kg', type: 'line', smooth: true, yAxisIndex: 0, data: [66.30,66.70,66.30,66.65,65.50,null,66.20], symbolSize: 8, itemStyle: { color: '#3d9bff' }, lineStyle: { width: 2.5 }, connectNulls: false, markPoint: { data: [{ type: 'min', itemStyle: { color: '#22c39a' }, label: { fontSize: 10, formatter: '{c}' } }] } },
+    { name: '体脂率 %', type: 'line', smooth: true, yAxisIndex: 1, data: [17.6,17.8,17.6,17.8,17.0,null,17.5], symbolSize: 8, itemStyle: { color: '#f9b24a' }, lineStyle: { width: 2.2, type: 'dashed' }, connectNulls: false }
+  ]
+});
+window.addEventListener('resize', function(){ weight.resize(); });
 </script>
 </body>
 </html>
