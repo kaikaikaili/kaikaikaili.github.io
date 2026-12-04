@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="alternate" type="application/rss+xml" title="李凯 Likai" href="/index.xml">
+    <title>TGRS 论文接受：非多普勒星载雷达反演台风垂直气流 - 李凯</title>
+    <link rel="canonical" href="https://lkk31.cn/blog/posts/tgrs-vertical-motion-retrieval.html">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="stylesheet" href="../../css/selfhost-fonts.css">
+    <link rel="stylesheet" href="../../css/academic.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "TGRS 论文接受：非多普勒星载雷达反演台风垂直气流", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "url": "https://lkk31.cn/blog/posts/tgrs-vertical-motion-retrieval.html", "author": {"@type": "Person", "name": "李凯", "url": "https://lkk31.cn/"}, "keywords": ["TGRS", "GPM DPR", "垂直气流反演", "台风", "深度学习", "U-Net", "DDIM"]}</script>
+</head>
+<body>
+    <div class="container">
+        <a href="../" class="back-home">← 返回博客</a>
+        <h1 class="page-title">TGRS 论文接受：非多普勒星载雷达反演台风垂直气流</h1>
+        <p class="page-sub">2026-12-03 · Research · IEEE TGRS</p>
+
+        <div class="section-label">论文信息</div>
+        <div class="paper-meta">
+            <p><strong>Toward Vertical-Air-Motion Retrieval from Non-Doppler Spaceborne Radar: A GPM DPR Application to Tropical Cyclones</strong></p>
+            <p>Kai Li, Haotian Tan, Xiang Pan, Kun Zhao, Huanmo Jia, Ziyi Zhang, Hao Huang</p>
+            <p><em>IEEE Transactions on Geoscience and Remote Sensing</em></p>
+            <div class="meta-links">
+                <a href="https://github.com/kaikaikaili/gpm_w" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+
+        <div class="section-label">背景与动机</div>
+        <p>
+            台风的三维垂直气流结构是理解其强度变化和降水分布的关键，但长期以来缺乏观测手段——
+            多普勒雷达（如机载雷达）成本高昂且覆盖有限，而新一代地球同步多普勒雷达（如 EarthCARE CPR）
+            覆盖范围窄、记录时长有限。全球长期观测数据主要来自 <strong>GPM DPR</strong>（Ku/Ka 双频降水雷达），
+            但它是非多普勒雷达，无法直接测量垂直速度。
+        </p>
+        <p>
+            我们的核心假设是：尽管 DPR 不直接测量速度，但台风的上升气流和下沉气流通过
+            <em>水凝物生成、垂直输送、相变、粒子尺寸演化</em>等微物理过程，
+            会在 Ku/Ka 双频反射率和双频比（DFR）中留下可解释的指纹。
+        </p>
+
+        <div class="section-label">方法框架</div>
+        <p>
+            由于 DPR 无法直接观测垂直速度，需要一个<strong>物理桥接</strong>来连接观测的反射率剖面与未观测的动力学变量：
+        </p>
+        <ol>
+            <li><strong>WRF 云分辨模拟</strong>：18 个西太平洋台风，1 km 高分辨率模拟，包含完整的微物理过程</li>
+            <li><strong>T-matrix 雷达前向算子</strong>：将模拟的水凝物分布投影为 DPR 观测模式的 Ku 反射率和 DFR</li>
+            <li><strong>双模型架构</strong>：确定性 U-Net + 概率性 DDIM（去噪扩散隐式模型）</li>
+        </ol>
+        <p>
+            训练数据共 <strong>63,449 个物理一致的样本块</strong>（47,537 训练 / 15,912 验证），
+            另有 2,534 个测试场景用于独立评估。
+        </p>
+
+        <div class="section-label">主要结果</div>
+        <table class="result-table">
+            <tr><th>指标</th><th>U-Net</th><th>DDIM</th></tr>
+            <tr><td>全柱相关系数 R</td><td><strong>0.83</strong></td><td>保留分布结构</td></tr>
+            <tr><td>MAE (m s<sup>-1</sup>)</td><td><strong>0.24</strong></td><td>—</td></tr>
+            <tr><td>不确定性量化</td><td>—</td><td>提供集合不确定性</td></tr>
+            <tr><td>极值保持</td><td>较平滑</td><td>更好保留对流柱结构</td></tr>
+        </table>
+        <p>
+            用真实 GPM 数据反演的台风案例与 <strong>EarthCARE CPR</strong> 的独立多普勒观测进行对比，
+            在整体结构和垂直分布上取得了令人鼓舞的一致性。
+        </p>
+
+        <div class="section-label">关键发现</div>
+        <ul>
+            <li><strong>双频信息至关重要</strong>：消融实验表明 DFR 输入对反演精度有显著贡献</li>
+            <li><strong>输入归因分析</strong>：Integrated Gradients 揭示不同高度的雷达变量对反演的相对重要性</li>
+            <li><strong>Domain gap</strong>：模拟与观测之间存在可识别的分布差异，未来需更精细的前向算子校准</li>
+            <li><strong>物理可解释性</strong>：DDIM 集合散布可用于诊断反演的不确定性来源</li>
+        </ul>
+
+        <div class="section-label">意义</div>
+        <p>
+            这项工作为利用 <strong>已积累十余年的 GPM DPR 观测记录</strong>
+            恢复台风垂直气流结构开辟了新途径。随着 FY-3G PMR 等新一代双频雷达的发射，
+            以及未来 INCUS 星系的补充观测，从非多普勒雷达反演动力学变量的框架
+            有望在全球风暴尺度监测中发挥更大作用。
+        </p>
+
+        <div class="section-label">Comments</div>
+        <script src="https://giscus.app/client.js"
+            data-repo="kaikaikaili/kaikaikaili.github.io"
+            data-repo-id="R_kgDOSFL-Kg"
+            data-category="Announcements"
+            data-category-id="DIC_kwDOSFL-Ks4DLpnj"
+            data-mapping="pathname"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="top"
+            data-theme="light"
+            data-lang="zh-CN"
+            data-loading="lazy"
+            crossorigin="anonymous" async>
+        </script>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 李凯 · 南京大学大气科学学院</p>
+        </footer>
+    </div>
+</body>
+</html>

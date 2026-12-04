@@ -320,3 +320,30 @@ a.pub-title:hover { color: var(--accent-dark); }
     a.log-item:hover { background: var(--card); }
     .status { border-color: #2e4a66; }
 }
+
+/* ---- paper detail page ---- */
+.paper-meta {
+    background: var(--accent-soft);
+    border: 1px solid #d5e3f0; border-left: 4px solid var(--accent);
+    border-radius: 10px; padding: 18px 22px; margin-bottom: 28px;
+}
+.paper-meta p { margin: 4px 0; font-size: .95rem; }
+.paper-meta .meta-links { margin-top: 10px; }
+.paper-meta .meta-links a { font-size: .84rem; margin-right: 14px; }
+
+.result-table {
+    width: 100%; border-collapse: collapse; margin: 14px 0 24px;
+    font-size: .92rem;
+}
+.result-table th, .result-table td {
+    padding: 10px 14px; border: 1px solid var(--line); text-align: left;
+}
+.result-table th {
+    background: var(--accent-soft); color: var(--accent-dark);
+    font-weight: 700; font-size: .82rem; letter-spacing: .04em;
+}
+.result-table tr:nth-child(even) { background: rgba(255,255,255,.5); }
+@media (prefers-color-scheme: dark) {
+    .result-table tr:nth-child(even) { background: rgba(28,35,43,.5); }
+    .paper-meta { border-color: #2e4a66; }
+}
