@@ -57,6 +57,7 @@ def main():
     year = sys.argv[2] if len(sys.argv) > 2 else str(datetime.date.today().year)
     out = sys.argv[3] if len(sys.argv) > 3 else os.path.join(os.path.dirname(__file__), '..', f'{year}-poster.svg')
     records = [r for r in parse(src_path) if r['date'].startswith(year)]
+    records.sort(key=lambda r: r['date'])
     assert records, 'no records parsed'
     today = records[-1]['date']
 

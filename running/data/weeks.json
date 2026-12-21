@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-21",
  "year": 2026,
  "weeks": [
   {
@@ -343,12 +343,52 @@
    "avg_pace_s": 285,
    "fastest_pace_s": 190,
    "longest_km": 20.01
+  },
+  {
+   "monday": "2026-11-23",
+   "km": 47.48,
+   "runs": 6,
+   "dur_min": 214,
+   "avg_pace_s": 270,
+   "fastest_pace_s": 230,
+   "longest_km": 21.33
+  },
+  {
+   "monday": "2026-11-30",
+   "km": 53.24,
+   "runs": 6,
+   "dur_min": 274,
+   "avg_pace_s": 309,
+   "fastest_pace_s": 285,
+   "longest_km": 22.61
+  },
+  {
+   "monday": "2026-12-07",
+   "km": 14.52,
+   "runs": 3,
+   "dur_min": 87,
+   "avg_pace_s": 358,
+   "fastest_pace_s": 288,
+   "longest_km": 7.85
+  },
+  {
+   "monday": "2026-12-14",
+   "km": 46.13,
+   "runs": 4,
+   "dur_min": 223,
+   "avg_pace_s": 290,
+   "fastest_pace_s": 281,
+   "longest_km": 15.2
   }
  ],
  "months": {
+  "2026-12": [
+   108.69,
+   12
+  ],
   "2026-11": [
-   107.7,
-   27
+   160.34,
+   34
   ],
   "2026-10": [
    165.8,
@@ -388,10 +428,10 @@
   ]
  },
  "totals": {
-  "km": 882.2,
-  "runs": 179,
-  "hours": 70.2,
-  "active_days": 130
+  "km": 1043.6,
+  "runs": 198,
+  "hours": 83.4,
+  "active_days": 148
  },
  "highlights": {
   "fastest": {
@@ -404,13 +444,13 @@
    "ts": 1795155074
   },
   "longest": {
-   "date": "2026-01-02",
-   "type": "赛道跑",
-   "km": 20.26,
-   "dur_s": 5832,
-   "pace_s": 288,
-   "hr": 162,
-   "ts": 1767342071
+   "date": "2026-12-06",
+   "type": "户外跑",
+   "km": 22.61,
+   "dur_s": 6451,
+   "pace_s": 285,
+   "hr": 144,
+   "ts": 1796538478
   },
   "best5k": {
    "date": "2026-11-08",

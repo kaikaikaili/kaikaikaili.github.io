@@ -13,17 +13,17 @@
 <text x="80" y="108" font-family="Instrument Sans,Work Sans,sans-serif" font-size="15" fill="#3d9bff" font-weight="700" letter-spacing="4" text-anchor="start">RUNNING · YEAR IN REVIEW</text>
 <text x="1120" y="108" font-family="Instrument Sans,Work Sans,sans-serif" font-size="15" fill="#22c39a" font-weight="700" letter-spacing="4" text-anchor="end">2026</text>
 <text x="80" y="172" font-family="Work Sans,PingFang SC,sans-serif" font-size="52" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">我的一年跑步</text>
-<text x="80" y="212" font-family="Work Sans,PingFang SC,sans-serif" font-size="15" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">南京大学 · COROS PACE 3 · 2026-01-01 → 2026-11-22</text>
-<text x="80" y="308" font-family="Instrument Sans,Work Sans,sans-serif" font-size="120" fill="#3d9bff" font-weight="700" letter-spacing="-2" text-anchor="start">882.2</text>
+<text x="80" y="212" font-family="Work Sans,PingFang SC,sans-serif" font-size="15" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">南京大学 · COROS PACE 3 · 2026-01-01 → 2026-12-20</text>
+<text x="80" y="308" font-family="Instrument Sans,Work Sans,sans-serif" font-size="120" fill="#3d9bff" font-weight="700" letter-spacing="-2" text-anchor="start">1043.6</text>
 <text x="380" y="294" font-family="Instrument Sans,Work Sans,sans-serif" font-size="30" fill="#b8c0d0" font-weight="400" letter-spacing="0" text-anchor="start">km</text>
 <text x="380" y="322" font-family="Instrument Sans,Work Sans,sans-serif" font-size="16" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">总里程</text>
-<text x="80" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">179</text>
+<text x="80" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">198</text>
 <text x="80" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">训练次数</text>
-<text x="288" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">70.1</text>
+<text x="288" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">83.4</text>
 <text x="288" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">运动时长 · h</text>
-<text x="496" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">130</text>
+<text x="496" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">148</text>
 <text x="496" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">跑步日</text>
-<text x="704" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">38</text>
+<text x="704" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">42</text>
 <text x="704" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">训练周</text>
 <text x="912" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">63.1</text>
 <text x="912" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">最大周跑量 · km</text>
@@ -31,36 +31,39 @@
 <rect x="80" y="590" width="62" height="52" rx="4" fill="url(#barG)"/>
 <text x="111.0" y="580.2481003497769" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">57</text>
 <text x="111.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">1月</text>
-<rect x="177" y="639" width="62" height="3" rx="1.5" fill="#2a3247"/>
-<text x="208.0" y="630" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">休</text>
-<text x="208.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">2月</text>
-<rect x="274" y="627" width="62" height="15" rx="4" fill="url(#barG)"/>
-<text x="305.0" y="617.0832227716801" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">16</text>
-<text x="305.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">3月</text>
-<rect x="371" y="574" width="62" height="68" rx="4" fill="url(#barG)"/>
-<text x="402.0" y="564.4810034977687" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">75</text>
-<text x="402.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">4月</text>
-<rect x="468" y="571" width="62" height="71" rx="4" fill="url(#barG)"/>
-<text x="499.0" y="561.0344952357979" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">78</text>
-<text x="499.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">5月</text>
-<rect x="565" y="508" width="62" height="134" rx="4" fill="url(#barG)"/>
-<text x="596.0" y="498.4184054999397" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">148</text>
-<text x="596.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">6月</text>
-<rect x="662" y="593" width="62" height="49" rx="4" fill="url(#barG)"/>
-<text x="693.0" y="583.2332649861296" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">54</text>
-<text x="693.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">7月</text>
-<rect x="759" y="577" width="62" height="65" rx="4" fill="url(#barG)"/>
-<text x="790.0" y="567.221927391147" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">72</text>
-<text x="790.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">8月</text>
-<rect x="856" y="544" width="62" height="98" rx="4" fill="url(#barG)"/>
-<text x="887.0" y="533.6071643951273" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">109</text>
-<text x="887.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">9月</text>
-<rect x="953" y="492" width="62" height="150" rx="4" fill="url(#barG)"/>
-<text x="984.0" y="482.0" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">166</text>
-<text x="984.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">10月</text>
-<rect x="1050" y="545" width="62" height="97" rx="4" fill="url(#barG)"/>
-<text x="1081.0" y="534.6022192739115" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">108</text>
-<text x="1081.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">11月</text>
+<rect x="168" y="639" width="62" height="3" rx="1.5" fill="#2a3247"/>
+<text x="199.0" y="630" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">休</text>
+<text x="199.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">2月</text>
+<rect x="256" y="627" width="62" height="15" rx="4" fill="url(#barG)"/>
+<text x="287.0" y="617.0832227716801" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">16</text>
+<text x="287.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">3月</text>
+<rect x="344" y="574" width="62" height="68" rx="4" fill="url(#barG)"/>
+<text x="375.0" y="564.4810034977687" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">75</text>
+<text x="375.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">4月</text>
+<rect x="432" y="571" width="62" height="71" rx="4" fill="url(#barG)"/>
+<text x="463.0" y="561.0344952357979" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">78</text>
+<text x="463.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">5月</text>
+<rect x="520" y="508" width="62" height="134" rx="4" fill="url(#barG)"/>
+<text x="551.0" y="498.4184054999397" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">148</text>
+<text x="551.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">6月</text>
+<rect x="608" y="593" width="62" height="49" rx="4" fill="url(#barG)"/>
+<text x="639.0" y="583.2332649861296" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">54</text>
+<text x="639.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">7月</text>
+<rect x="696" y="577" width="62" height="65" rx="4" fill="url(#barG)"/>
+<text x="727.0" y="567.221927391147" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">72</text>
+<text x="727.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">8月</text>
+<rect x="784" y="544" width="62" height="98" rx="4" fill="url(#barG)"/>
+<text x="815.0" y="533.6071643951273" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">109</text>
+<text x="815.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">9月</text>
+<rect x="872" y="492" width="62" height="150" rx="4" fill="url(#barG)"/>
+<text x="903.0" y="482.0" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">166</text>
+<text x="903.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">10月</text>
+<rect x="960" y="497" width="62" height="145" rx="4" fill="url(#barG)"/>
+<text x="991.0" y="486.9571824870342" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">160</text>
+<text x="991.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">11月</text>
+<rect x="1048" y="544" width="62" height="98" rx="4" fill="url(#barG)"/>
+<text x="1079.0" y="533.6795320226752" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">109</text>
+<text x="1079.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">12月</text>
 <line x1="80" y1="642" x2="1120" y2="642" stroke="#2a3247"/>
 <text x="80" y="706" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">跑步日历</text>
 <text x="1120" y="706" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="end">颜色越亮 · 跑得越多</text>
@@ -406,7 +409,36 @@
 <rect x="954" y="781" width="15" height="15" rx="3" fill="#1e2536"/>
 <rect x="954" y="800" width="15" height="15" rx="3" fill="#1b3a5c"/>
 <rect x="954" y="819" width="15" height="15" rx="3" fill="#3d9bff"/>
-<rect x="954" y="838" width="15" height="15" rx="3" fill="#8fc7ff" stroke="#3d9bff" stroke-opacity="0.5"/>
+<rect x="954" y="838" width="15" height="15" rx="3" fill="#8fc7ff"/>
+<rect x="973" y="724" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="973" y="743" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="973" y="762" width="15" height="15" rx="3" fill="#3d9bff"/>
+<rect x="973" y="781" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="973" y="800" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="973" y="819" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="973" y="838" width="15" height="15" rx="3" fill="#8fc7ff"/>
+<rect x="992" y="724" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="992" y="743" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="992" y="762" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="992" y="781" width="15" height="15" rx="3" fill="#3d9bff"/>
+<rect x="992" y="800" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="992" y="819" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="992" y="838" width="15" height="15" rx="3" fill="#8fc7ff"/>
+<text x="1011" y="716" font-family="Instrument Sans,Work Sans,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">12月</text>
+<rect x="1011" y="724" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1011" y="743" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="1011" y="762" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1011" y="781" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1011" y="800" width="15" height="15" rx="3" fill="#3d9bff"/>
+<rect x="1011" y="819" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1011" y="838" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1030" y="724" width="15" height="15" rx="3" fill="#8fc7ff"/>
+<rect x="1030" y="743" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1030" y="762" width="15" height="15" rx="3" fill="#8fc7ff"/>
+<rect x="1030" y="781" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1030" y="800" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1030" y="819" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="1030" y="838" width="15" height="15" rx="3" fill="#3d9bff" stroke="#3d9bff" stroke-opacity="0.5"/>
 <text x="999" y="892" font-family="Work Sans,PingFang SC,sans-serif" font-size="10" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="end">少</text>
 <rect x="1025" y="879" width="15" height="15" rx="3" fill="#1e2536"/>
 <rect x="1044" y="879" width="15" height="15" rx="3" fill="#1b3a5c"/>
@@ -416,9 +448,9 @@
 <text x="1134" y="892" font-family="Work Sans,PingFang SC,sans-serif" font-size="10" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="end">多</text>
 <text x="80" y="945" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">年度亮点</text>
 <rect x="80" y="953" width="242" height="112" rx="10" fill="#171d2c" stroke="#2a3247"/>
-<text x="100" y="989" font-family="Instrument Sans,Work Sans,sans-serif" font-size="24" fill="#3d9bff" font-weight="700" letter-spacing="0" text-anchor="start">20.26 km</text>
+<text x="100" y="989" font-family="Instrument Sans,Work Sans,sans-serif" font-size="24" fill="#3d9bff" font-weight="700" letter-spacing="0" text-anchor="start">22.61 km</text>
 <text x="100" y="1019" font-family="Work Sans,PingFang SC,sans-serif" font-size="13" fill="#e8ecf4" font-weight="600" letter-spacing="0" text-anchor="start">最长单次</text>
-<text x="100" y="1043" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">01-02 · 年度最长距离</text>
+<text x="100" y="1043" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">12-06 · 年度最长距离</text>
 <rect x="346" y="953" width="242" height="112" rx="10" fill="#171d2c" stroke="#2a3247"/>
 <text x="366.0" y="989" font-family="Instrument Sans,Work Sans,sans-serif" font-size="24" fill="#3d9bff" font-weight="700" letter-spacing="0" text-anchor="start">3:42 /km</text>
 <text x="366.0" y="1019" font-family="Work Sans,PingFang SC,sans-serif" font-size="13" fill="#e8ecf4" font-weight="600" letter-spacing="0" text-anchor="start">最佳 5km 配速</text>
@@ -430,16 +462,16 @@
 <rect x="878" y="953" width="242" height="112" rx="10" fill="#171d2c" stroke="#2a3247"/>
 <text x="898.0" y="989" font-family="Instrument Sans,Work Sans,sans-serif" font-size="24" fill="#3d9bff" font-weight="700" letter-spacing="0" text-anchor="start">8 天</text>
 <text x="898.0" y="1019" font-family="Work Sans,PingFang SC,sans-serif" font-size="13" fill="#e8ecf4" font-weight="600" letter-spacing="0" text-anchor="start">最长连续跑步</text>
-<text x="898.0" y="1043" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">全年 130 个跑步日</text>
+<text x="898.0" y="1043" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">全年 148 个跑步日</text>
 <text x="80" y="1115" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">场地分布</text>
-<rect x="80" y="1141" width="649" height="18" rx="4" fill="#3d9bff"/>
-<text x="80" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#3d9bff" font-weight="600" letter-spacing="0" text-anchor="start">户外跑 550.3 km · 96 次</text>
-<rect x="735" y="1141" width="391" height="18" rx="4" fill="#22c39a"/>
-<text x="734.7327136703691" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#22c39a" font-weight="600" letter-spacing="0" text-anchor="start">赛道跑 331.9 km · 83 次</text>
+<rect x="80" y="1141" width="652" height="18" rx="4" fill="#3d9bff"/>
+<text x="80" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#3d9bff" font-weight="600" letter-spacing="0" text-anchor="start">户外跑 654.7 km · 107 次</text>
+<rect x="738" y="1141" width="388" height="18" rx="4" fill="#22c39a"/>
+<text x="738.4515139900342" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#22c39a" font-weight="600" letter-spacing="0" text-anchor="start">赛道跑 388.9 km · 91 次</text>
 <text x="80" y="1233" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">竞技水平</text>
 <text x="1120" y="1229" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">见 lkk31.xyz/running</text>
 <line x1="80" y1="1599" x2="1120" y2="1599" stroke="#2a3247"/>
-<text x="80" y="1633" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="1" text-anchor="start">COROS · Year in Sport 2026 · generated 2026-11-23</text>
+<text x="80" y="1633" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="1" text-anchor="start">COROS · Year in Sport 2026 · generated 2026-12-21</text>
 <text x="80" y="1655" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="1" text-anchor="start">数据已脱敏 · lkk31.xyz/running</text>
 <text x="1120" y="1655" font-family="Instrument Sans,Work Sans,sans-serif" font-size="14" fill="#b8c0d0" font-weight="700" letter-spacing="4" text-anchor="end">LKK</text>
 </svg>
