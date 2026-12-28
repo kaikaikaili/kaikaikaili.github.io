@@ -13,17 +13,17 @@
 <text x="80" y="108" font-family="Instrument Sans,Work Sans,sans-serif" font-size="15" fill="#3d9bff" font-weight="700" letter-spacing="4" text-anchor="start">RUNNING · YEAR IN REVIEW</text>
 <text x="1120" y="108" font-family="Instrument Sans,Work Sans,sans-serif" font-size="15" fill="#22c39a" font-weight="700" letter-spacing="4" text-anchor="end">2026</text>
 <text x="80" y="172" font-family="Work Sans,PingFang SC,sans-serif" font-size="52" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">我的一年跑步</text>
-<text x="80" y="212" font-family="Work Sans,PingFang SC,sans-serif" font-size="15" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">南京大学 · COROS PACE 3 · 2026-01-01 → 2026-12-20</text>
-<text x="80" y="308" font-family="Instrument Sans,Work Sans,sans-serif" font-size="120" fill="#3d9bff" font-weight="700" letter-spacing="-2" text-anchor="start">1043.6</text>
+<text x="80" y="212" font-family="Work Sans,PingFang SC,sans-serif" font-size="15" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">南京大学 · COROS PACE 3 · 2026-01-01 → 2026-12-27</text>
+<text x="80" y="308" font-family="Instrument Sans,Work Sans,sans-serif" font-size="120" fill="#3d9bff" font-weight="700" letter-spacing="-2" text-anchor="start">1093.9</text>
 <text x="380" y="294" font-family="Instrument Sans,Work Sans,sans-serif" font-size="30" fill="#b8c0d0" font-weight="400" letter-spacing="0" text-anchor="start">km</text>
 <text x="380" y="322" font-family="Instrument Sans,Work Sans,sans-serif" font-size="16" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">总里程</text>
-<text x="80" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">198</text>
+<text x="80" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">202</text>
 <text x="80" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">训练次数</text>
-<text x="288" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">83.4</text>
+<text x="288" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">87.4</text>
 <text x="288" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">运动时长 · h</text>
-<text x="496" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">148</text>
+<text x="496" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">152</text>
 <text x="496" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">跑步日</text>
-<text x="704" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">42</text>
+<text x="704" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">43</text>
 <text x="704" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">训练周</text>
 <text x="912" y="366" font-family="Instrument Sans,Work Sans,sans-serif" font-size="26" fill="#e8ecf4" font-weight="700" letter-spacing="0" text-anchor="start">63.1</text>
 <text x="912" y="388" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">最大周跑量 · km</text>
@@ -61,8 +61,8 @@
 <rect x="960" y="497" width="62" height="145" rx="4" fill="url(#barG)"/>
 <text x="991.0" y="486.9571824870342" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">160</text>
 <text x="991.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">11月</text>
-<rect x="1048" y="544" width="62" height="98" rx="4" fill="url(#barG)"/>
-<text x="1079.0" y="533.6795320226752" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">109</text>
+<rect x="1048" y="498" width="62" height="144" rx="4" fill="url(#barG)"/>
+<text x="1079.0" y="488.1512483415752" font-family="Instrument Sans,Work Sans,sans-serif" font-size="13" fill="#b8c0d0" font-weight="600" letter-spacing="0" text-anchor="middle">159</text>
 <text x="1079.0" y="662" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="middle">12月</text>
 <line x1="80" y1="642" x2="1120" y2="642" stroke="#2a3247"/>
 <text x="80" y="706" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">跑步日历</text>
@@ -438,7 +438,14 @@
 <rect x="1030" y="781" width="15" height="15" rx="3" fill="#1e2536"/>
 <rect x="1030" y="800" width="15" height="15" rx="3" fill="#1e2536"/>
 <rect x="1030" y="819" width="15" height="15" rx="3" fill="#24568c"/>
-<rect x="1030" y="838" width="15" height="15" rx="3" fill="#3d9bff" stroke="#3d9bff" stroke-opacity="0.5"/>
+<rect x="1030" y="838" width="15" height="15" rx="3" fill="#3d9bff"/>
+<rect x="1049" y="724" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1049" y="743" width="15" height="15" rx="3" fill="#8fc7ff"/>
+<rect x="1049" y="762" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1049" y="781" width="15" height="15" rx="3" fill="#1e2536"/>
+<rect x="1049" y="800" width="15" height="15" rx="3" fill="#3d9bff"/>
+<rect x="1049" y="819" width="15" height="15" rx="3" fill="#24568c"/>
+<rect x="1049" y="838" width="15" height="15" rx="3" fill="#8fc7ff" stroke="#3d9bff" stroke-opacity="0.5"/>
 <text x="999" y="892" font-family="Work Sans,PingFang SC,sans-serif" font-size="10" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="end">少</text>
 <rect x="1025" y="879" width="15" height="15" rx="3" fill="#1e2536"/>
 <rect x="1044" y="879" width="15" height="15" rx="3" fill="#1b3a5c"/>
@@ -462,16 +469,16 @@
 <rect x="878" y="953" width="242" height="112" rx="10" fill="#171d2c" stroke="#2a3247"/>
 <text x="898.0" y="989" font-family="Instrument Sans,Work Sans,sans-serif" font-size="24" fill="#3d9bff" font-weight="700" letter-spacing="0" text-anchor="start">8 天</text>
 <text x="898.0" y="1019" font-family="Work Sans,PingFang SC,sans-serif" font-size="13" fill="#e8ecf4" font-weight="600" letter-spacing="0" text-anchor="start">最长连续跑步</text>
-<text x="898.0" y="1043" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">全年 148 个跑步日</text>
+<text x="898.0" y="1043" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">全年 152 个跑步日</text>
 <text x="80" y="1115" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">场地分布</text>
-<rect x="80" y="1141" width="652" height="18" rx="4" fill="#3d9bff"/>
-<text x="80" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#3d9bff" font-weight="600" letter-spacing="0" text-anchor="start">户外跑 654.7 km · 107 次</text>
-<rect x="738" y="1141" width="388" height="18" rx="4" fill="#22c39a"/>
-<text x="738.4515139900342" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#22c39a" font-weight="600" letter-spacing="0" text-anchor="start">赛道跑 388.9 km · 91 次</text>
+<rect x="80" y="1141" width="656" height="18" rx="4" fill="#3d9bff"/>
+<text x="80" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#3d9bff" font-weight="600" letter-spacing="0" text-anchor="start">户外跑 689.8 km · 109 次</text>
+<rect x="742" y="1141" width="384" height="18" rx="4" fill="#22c39a"/>
+<text x="741.7923027699054" y="1181" font-family="Work Sans,PingFang SC,sans-serif" font-size="12" fill="#22c39a" font-weight="600" letter-spacing="0" text-anchor="start">赛道跑 404.1 km · 93 次</text>
 <text x="80" y="1233" font-family="Instrument Sans,Work Sans,sans-serif" font-size="17" fill="#e8ecf4" font-weight="700" letter-spacing="1" text-anchor="start">竞技水平</text>
 <text x="1120" y="1229" font-family="Work Sans,PingFang SC,sans-serif" font-size="11" fill="#7a8398" font-weight="400" letter-spacing="0" text-anchor="start">见 lkk31.xyz/running</text>
 <line x1="80" y1="1599" x2="1120" y2="1599" stroke="#2a3247"/>
-<text x="80" y="1633" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="1" text-anchor="start">COROS · Year in Sport 2026 · generated 2026-12-21</text>
+<text x="80" y="1633" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="1" text-anchor="start">COROS · Year in Sport 2026 · generated 2026-12-28</text>
 <text x="80" y="1655" font-family="Instrument Sans,Work Sans,sans-serif" font-size="12" fill="#7a8398" font-weight="400" letter-spacing="1" text-anchor="start">数据已脱敏 · lkk31.xyz/running</text>
 <text x="1120" y="1655" font-family="Instrument Sans,Work Sans,sans-serif" font-size="14" fill="#b8c0d0" font-weight="700" letter-spacing="4" text-anchor="end">LKK</text>
 </svg>

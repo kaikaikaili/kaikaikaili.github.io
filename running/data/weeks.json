@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-28",
  "year": 2026,
  "weeks": [
   {
@@ -379,12 +379,21 @@
    "avg_pace_s": 290,
    "fastest_pace_s": 281,
    "longest_km": 15.2
+  },
+  {
+   "monday": "2026-12-21",
+   "km": 50.33,
+   "runs": 4,
+   "dur_min": 236,
+   "avg_pace_s": 282,
+   "fastest_pace_s": 275,
+   "longest_km": 20.06
   }
  ],
  "months": {
   "2026-12": [
-   108.69,
-   12
+   159.02,
+   16
   ],
   "2026-11": [
    160.34,
@@ -428,10 +437,10 @@
   ]
  },
  "totals": {
-  "km": 1043.6,
-  "runs": 198,
-  "hours": 83.4,
-  "active_days": 148
+  "km": 1093.9,
+  "runs": 202,
+  "hours": 87.3,
+  "active_days": 152
  },
  "highlights": {
   "fastest": {
