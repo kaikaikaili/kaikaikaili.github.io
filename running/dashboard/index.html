@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lkk · 2026 训练看板</title>
+  <meta name="description" content="lkk 的 2026 赛季训练数据看板：跑量、配速、心率区间、训练负荷与体能趋势。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c9f73a' d='M13 2 4 14h6l-1 8 9-12h-6l1-8z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">LKK <span>· TRAINING LAB</span></div>
+          <div class="brand-sub">2026 赛季训练数据看板</div>
+        </div>
+      </div>
+      <div class="top-meta">
+        <span class="pill live"><i></i>COROS EvoLab</span>
+        <span class="pill">数据截至 2026-12-31</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- 年度跑量 + 当前体能 -->
+      <section class="hero-grid">
+        <article class="card hero">
+          <div class="eyebrow">2026 Season · 年度累计跑量</div>
+          <div class="hero-number">
+            <span class="grad" id="heroTotalKm">0</span><span class="unit">km</span>
+          </div>
+          <div class="hero-inline" id="heroInline"></div>
+          <div class="hero-spark"><div id="cumChart" class="chart-spark"></div></div>
+        </article>
+
+        <aside class="card fitness">
+          <div class="card-head" style="margin-bottom:0">
+            <div>
+              <div class="card-title">当前体能状态</div>
+              <div class="card-sub">COROS EvoLab · 12-31 更新</div>
+            </div>
+          </div>
+          <div class="fitness-top">
+            <div class="ring" id="recoveryRing"></div>
+            <div class="fitness-grid" id="fitnessGrid"></div>
+          </div>
+          <div class="fitness-foot">体重 66.5 kg · BMI 22.5 · 阈值心率 177 bpm（LTHR 分区基准）</div>
+        </aside>
+      </section>
+
+      <!-- 关键数字 -->
+      <section class="kpi-grid" id="kpiGrid"></section>
+
+      <!-- 赛绩预测 -->
+      <section class="card preds">
+        <div class="pred-head">
+          <div>
+            <div class="card-title">赛绩预测</div>
+            <div class="card-sub">COROS EvoLab 基于当前体能给出的成绩预测</div>
+          </div>
+          <div class="pred-badge" id="predBadge"></div>
+        </div>
+        <div class="pred-grid" id="predGrid"></div>
+      </section>
+
+      <!-- 跑量节奏 -->
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">跑量节奏</div>
+            <div class="card-sub" id="volSub"></div>
+          </div>
+          <div class="seg" id="volToggle">
+            <button data-mode="week" class="active">周</button>
+            <button data-mode="month">月</button>
+          </div>
+        </div>
+        <div class="chart" id="volChart" style="height:320px"></div>
+        <div class="card-note" id="volNote"></div>
+      </section>
+
+      <!-- 效率散点 + 强度分布 -->
+      <section class="grid cols-2">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">配速–心率效率图</div>
+              <div class="card-sub">X 平均配速（越快越靠右）· Y 平均心率 · 气泡大小 = 距离</div>
+            </div>
+          </div>
+          <div class="chart" id="effChart" style="height:360px"></div>
+          <div class="card-note">越靠右下（配速越快、心率越低）有氧效率越好；黄绿 = 户外跑，青 = 操场跑。仅统计 ≥2 km 的跑步。</div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">强度分布</div>
+              <div class="card-sub">按每次课平均心率归类 · COROS 乳酸阈心率区间（LTHR 177）</div>
+            </div>
+          </div>
+          <div class="zone-wrap">
+            <div class="chart" id="zoneDonut"></div>
+            <div class="zone-legend" id="zoneLegend"></div>
+          </div>
+          <div class="card-note">按每次课平均心率归类；间歇/阈值课的平均心率会低于主课实际强度，仅作粗略强度画像。</div>
+        </article>
+      </section>
+
+      <!-- 训练负荷 -->
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">训练负荷</div>
+            <div class="card-sub">COROS EvoLab · 近 180 天 · 7 天负荷 / 6 周负荷 / 负荷比</div>
+          </div>
+          <div class="legend" id="loadLegend"></div>
+        </div>
+        <div class="chart" id="loadChart" style="height:300px"></div>
+        <div class="card-note">负荷比 = 7 天负荷 ÷ 6 周负荷，右轴绿色带（0.8–1.2）为适宜区间；&gt;1.2 偏激进，&lt;0.8 偏低（减量或休整）。</div>
+      </section>
+
+      <!-- 体能趋势 + 恢复状态 -->
+      <section class="grid cols-2">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">体能趋势</div>
+              <div class="card-sub">VO2max（左轴 · 阶梯）与 跑力等级（右轴）· 近 180 天</div>
+            </div>
+            <div class="legend" id="fitLegend"></div>
+          </div>
+          <div class="chart" id="fitChart" style="height:270px"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">恢复状态</div>
+              <div class="card-sub" id="recSub"></div>
+            </div>
+          </div>
+          <div class="chart" id="recChart" style="height:270px"></div>
+        </article>
+      </section>
+
+      <!-- 全年配速轨迹 -->
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">全年配速轨迹</div>
+            <div class="card-sub">每次跑步平均配速 · 越靠上越快 · 气泡大小 = 距离（仅显示 ≥2 km）</div>
+          </div>
+        </div>
+        <div class="chart" id="paceChart" style="height:320px"></div>
+        <div class="card-note">黄绿 = 户外跑，青 = 操场跑。已标注：绍兴半马（11-29 · 1:21:51）与全年最长一次（12/6 · 22.6 km）。</div>
+      </section>
+
+      <!-- 类型构成 + 年度之最 -->
+      <section class="grid type-grid">
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">训练类型构成</div>
+              <div class="card-sub">按距离占比</div>
+            </div>
+          </div>
+          <div class="type-donut" id="typeDonut"></div>
+          <div class="zone-legend" id="typeLegend" style="margin-top:12px"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <div class="card-title">年度之最</div>
+              <div class="card-sub">2026 赛季高光数据</div>
+            </div>
+          </div>
+          <div class="hl-grid" id="hlGrid"></div>
+        </article>
+      </section>
+
+      <!-- 训练明细 -->
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">训练明细</div>
+            <div class="card-sub">点击表头排序 · 含 2026 年全年记录</div>
+          </div>
+          <div class="fchips" id="tblFilters"></div>
+        </div>
+        <div class="table-wrap">
+          <table class="tbl" id="actTable"></table>
+        </div>
+        <div class="table-foot" id="tblFoot"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>数据来源：COROS（querySportRecords / queryEvoLab / queryUserInfo）· 数据由 scripts/build-data.mjs 生成并内嵌于 js/data.js</span>
+      <span>lkk · 2026 训练看板 · 本地离线页面</span>
+    </footer>
+  </div>
+
+  <div class="tooltip" id="tooltip"></div>
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
