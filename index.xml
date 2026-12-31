@@ -6,28 +6,77 @@
     <description>雷达气象 × 深度学习 · 跑步与数据 — lkk31.cn 最新文章</description>
     <generator>lkk31.cn</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://lkk31.cn/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>COROS 训练周报 · 第 52 周（50.3 km · 20km 长课收官 · 年度 1093.9 km）</title>
+      <link>https://lkk31.cn/blog/posts/weekly-review-2026-12-21/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/weekly-review-2026-12-21/</guid>
+      <description>4 次跑步 50.33 km（年内第 4 高）：周二 15km 底课 + 周五赛道 10km @4:35 + 周日 20.06km 长课；HRV 基线上移至 106ms，三次低于基线均次日反弹；负荷比 0.73–1.12，周日 Optimized</description>
+    </item>
+    <item>
+      <title>COROS 训练周报 · 第 51 周（量回升 · 双 15km · HRV 谷底反弹）</title>
+      <link>https://lkk31.cn/blog/posts/weekly-review-2026-12-20/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/weekly-review-2026-12-20/</guid>
+      <description>跑量 14.5 → 46.13 km，周一/周三双 15km 引发 HRV 80ms Low 警报，三次强制刹车后周末强劲反弹至 121ms；今晨体重 64.35kg / 体脂 16.7% 双创历史新低</description>
+    </item>
+    <item>
+      <title>COROS 训练周报 · 第 50 周（低量恢复周 · 间歇回归）</title>
+      <link>https://lkk31.cn/blog/posts/weekly-review-2026-12-13/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/weekly-review-2026-12-13/</guid>
+      <description>主动减量 48 → 14.52 km 还疲劳债：一次恢复跑 + 一场间歇课；12-12 疲劳信号三重奏（HRV 90 / RHR 48 / 睡眠 73 分）次日自然回稳，HRV 基线 104 → 107 上移</description>
+    </item>
+    <item>
+      <title>COROS 训练周报 · 第 49 周（22km 长课 · TGRS 接受 · 体脂三连新低）</title>
+      <link>https://lkk31.cn/blog/posts/weekly-review-2026-12-07/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/weekly-review-2026-12-07/</guid>
+      <description>周跑 48.04 km + 骑行 15.26 km：节奏跑→过渡→组合→休息→22.61km 长课。HRV 基线上移 101→104，负荷比 7 天全 Optimized；今晨体重 65.00kg / 体脂 16.7% 再创新低</description>
+    </item>
+    <item>
+      <title>TGRS 论文接受：非多普勒星载雷达反演台风垂直气流</title>
+      <link>https://lkk31.cn/blog/posts/tgrs-vertical-motion-retrieval.html</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/tgrs-vertical-motion-retrieval.html</guid>
+      <description>利用物理桥接 + 深度学习（U-Net / DDIM）从 GPM DPR 双频反射率反演台风三维垂直气流，U-Net 全柱相关系数 0.83，MAE 0.24 m s⁻¹…</description>
+    </item>
+    <item>
+      <title>COROS 训练周报 · 第 48 周（赛前激活 + 绍兴 21.33km · 周跑量 49.49km）</title>
+      <link>https://lkk31.cn/blog/posts/weekly-review-2026-11-30/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/weekly-review-2026-11-30/</guid>
+      <description>周一~周五都有训练（赛前激活 3×1km @ 周二最科学）；绍兴出差期间迪荡湖 21km @ 3:50 核心课；周跑量 49.49km（比预估高 67%）；11-26 赛前最后一天完全休息、11-27 加 6.67km 骑行通勤</description>
+    </item>
     <item>
       <title>COROS 训练周报 · 第 47 周（睡眠 · 恢复 · 训练 · 下周建议）</title>
       <link>https://lkk31.cn/blog/posts/weekly-review-2026-11-21/</link>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
       <guid>https://lkk31.cn/blog/posts/weekly-review-2026-11-21/</guid>
-      <description>基于 COROS PACE 3 自动采集的 7 天数据：睡眠评分、HRV、RHR、训练负荷比与 9 次训练配速全景。附下周可落地的 3 条调整建议。</description>
+      <description>基于 COROS PACE 3 自动采集的 7 天数据：睡眠评分、HRV、RHR、训练负荷比与 9 次训练配速全景。附下周可落地的 3 条调整建议…</description>
+    </item>
+    <item>
+      <title>COROS 训练周报 · 第 47 周（54.3 km · 睡眠 · 恢复 · 训练 · 下周建议）</title>
+      <link>https://lkk31.cn/blog/posts/weekly-review-2026-11-16/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0800</pubDate>
+      <guid>https://lkk31.cn/blog/posts/weekly-review-2026-11-16/</guid>
+      <description>基于 COROS PACE 3 自动采集的 7 天数据：周日 20 km 负分割长距离收官，周跑量年内第二高；HRV 一度偏离基线 15 ms 后回归。附下周可落地的 3 条调整建议…</description>
     </item>
     <item>
       <title>深度学习驱动的星载雷达反演：从理论到实现</title>
       <link>https://lkk31.cn/blog/posts/radar-deep-learning.html</link>
       <pubDate>Mon, 20 Jan 2025 00:00:00 +0800</pubDate>
       <guid>https://lkk31.cn/blog/posts/radar-deep-learning.html</guid>
-      <description>探讨如何利用 U-Net 架构处理 GPM-DPR 双频数据，解决台风环境下垂直速度观测的缺失问题。</description>
+      <description>探讨如何利用 U-Net 架构处理 GPM-DPR 双频数据，解决台风环境下垂直速度观测的缺失问题…</description>
     </item>
     <item>
       <title>大气科学与马拉松：耐力的双重修行</title>
       <link>https://lkk31.cn/blog/posts/marathon-running.html</link>
       <pubDate>Sun, 15 Dec 2024 00:00:00 +0800</pubDate>
       <guid>https://lkk31.cn/blog/posts/marathon-running.html</guid>
-      <description>在南大校园的 1000 公里跑量中，我发现科研与长跑在本质上有着惊人的相似性。</description>
+      <description>在南大校园的 1000 公里跑量中，我发现科研与长跑在本质上有着惊人的相似性…</description>
     </item>
   </channel>
 </rss>

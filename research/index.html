@@ -1,144 +1,69 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="zh-CN">
 <head>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="alternate" type="application/rss+xml" title="李凯 Likai" href="/index.xml">
-<meta http-equiv="content-type" content="text/html; charset=utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-<meta name="description" content="Simple minimalist theme">
-<meta name="keywords" content="minimalist,blog,goa,hugo,developer">
-
-<title>
-  LK - Research 
-</title>
+    <link rel="manifest" href="/manifest.json">
+    <title>研究 - 李凯</title>
     <link rel="canonical" href="https://lkk31.cn/research/">
-
-<meta name="generator" content="Hugo 0.128.0">
-
-
-
-<link rel="stylesheet" href="https://lkk31.cn/css/github-syntax.css">
-
-
-<link rel="stylesheet" href="../css/selfhost-fonts.css">
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"/>
-<link rel="stylesheet" href="https://lkk31.cn/css/main.css">
-<link rel="stylesheet" href="https://lkk31.cn/css/custom.css">
-
-
-
-
-
-
-
-<link rel="manifest" href="../manifest.json">
-
-<meta name="theme-color" content="#ffffff">
-
+    <meta name="description" content="李凯的研究方向：雷达气象学、云微物理与深度学习，聚焦星载双频雷达台风降水垂直速度定量反演。">
+    <link rel="stylesheet" href="../css/selfhost-fonts.css">
+    <link rel="stylesheet" href="../css/academic.css">
 </head>
-<body lang="en-us">
+<body>
+    <div class="container">
+        <a href="../" class="back-home">← 返回首页</a>
+        <h1 class="page-title">研究</h1>
+        <p class="page-sub">Research</p>
 
+        <div class="section-label">Overview</div>
+        <p>
+            我的研究位于<strong>大气科学</strong>、<strong>雷达气象学</strong>与<strong>深度学习</strong>的交汇处：
+            利用深度学习算法解析复杂的云物理过程与降水垂直结构，尤其关注台风等极端天气系统中的定量反演问题。
+            更多经历请见<a href="../about/">个人简介</a>、<a href="../cv/">CV</a> 与<a href="../publications/">学术成果</a>。
+        </p>
 
-<div class="container">
+        <div class="section-label">Research Directions</div>
+        <div class="card">
+            <h3>雷达气象学 · 星载双频雷达</h3>
+            <p class="sub">基于 GPM DPR 的 Ku/Ka 双频反射率与双频比（DFR）观测，研究非多普勒雷达条件下动力学变量的定量反演。</p>
+        </div>
+        <div class="card">
+            <h3>云微物理 · 台风降水垂直结构</h3>
+            <p class="sub">结合 WRF 云分辨模拟与 T-matrix 雷达前向算子，构建物理一致的「微物理—雷达观测」桥接样本。</p>
+        </div>
+        <div class="card">
+            <h3>深度学习 · 确定性 + 概率反演</h3>
+            <p class="sub">U-Net 确定性模型与 DDIM 扩散模型相结合，以集合散布刻画反演结果的不确定性。</p>
+        </div>
 
+        <div class="section-label">Ongoing Project</div>
+        <div class="mission">
+            <h3><span class="live-dot"></span>在研课题 · 青年学生基础研究项目</h3>
+            <p>
+                <strong class="mission-title">深度学习驱动的星载双频雷达台风降水垂直速度定量反演研究</strong><br>
+                基于 GPM-DPR 双频雷达观测，探索深度学习在降水粒子垂直速度反演中的应用。
+            </p>
+        </div>
 
+        <div class="section-label">Selected Output</div>
+        <article class="card">
+            <span class="status">Accepted · 2026-12</span>
+            <span class="pub-title">Toward Vertical-Air-Motion Retrieval from Non-Doppler Spaceborne Radar: A GPM DPR Application to Tropical Cyclones</span>
+            <p class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (TGRS)</p>
+            <div class="pub-links">
+                <a href="../blog/posts/tgrs-vertical-motion-retrieval.html">论文总结</a>
+                <a href="../publications/">全部成果</a>
+            </div>
+        </article>
 
-
-
-<header class="text-left content-header">
-  <h1 class="author"><a href="../">Li Kai</a></h1>
-</header>
-
-
-<section id="menu-pane" class="menu text-center">
-  <a class="menu-item" href="../about/">about</a>
-  <a class="menu-item" href="../cv/">cv</a>
-  <a class="menu-item" href="../blog/">blog</a>
-  <a class="menu-item" href="../research/">research</a>
-  <a class="menu-item" href="../viz/">visualizations</a>
-</section>
-
-<script>
-    MathJax = {
-      tex: {
-        inlineMath: [
-          ["$", "$"],
-          ["\\(", "\\)"],
-        ],
-        displayMath: [
-          ["$$", "$$"],
-          ["\\[", "\\]"],
-        ],
-        processEscapes: true,
-        processEnvironments: true,
-      },
-      options: {
-        skipHtmlTags: ["script", "noscript", "style", "textarea", "pre"],
-      },
-    };
-
-  </script>
-  <script
-    type="text/javascript"
-    id="MathJax-script"
-    async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
-  ></script>
-
-<section id="content-pane" class="">
-  <div class="col-md-12 content">
-    
-      <h2 class="title">Research</h1>
-
-    <p class="meta">
-      
-    </p>
-
-        <p>我的研究位于<strong>大气科学</strong>、<strong>雷达气象学</strong>与<strong>深度学习</strong>的交汇处：
-利用深度学习算法解析复杂的云物理过程与降水垂直结构，尤其关注台风等极端天气系统中的定量反演问题。</p>
-<div class="mission" style="margin: 18px 0; padding: 16px 20px; background: #eef4f9; border-left: 4px solid #1c5d99; border-radius: 8px;">
-<p style="margin: 0;"><strong>在研课题 · 青年学生基础研究项目</strong><br>
-深度学习驱动的星载双频雷达台风降水垂直速度定量反演研究 —— 基于 GPM-DPR 双频雷达观测，探索深度学习在降水粒子垂直速度反演中的应用。</p>
-</div>
-<p>更多细节请见 <a href="../about/">个人简介</a> 与 <a href="../cv/">CV</a>。</p>
-
-  </div>
-</section>
-
-
-<footer class="text-center footer">
-  <hr />
-  
-  <h6 class="text-center copyright">© 2026 李凯 Li Kai</h6>
-  
-  <h6 class="text-center extra-footer">Reach me at <a href="#" data-email data-email-text></a></h6>
-  
-  
-</footer>
-
-</div>
-
-
-<script src="../../_assets/jquery.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
-<script src="../js/main.js"></script>
-<script src="../js/custom.js"></script>
-
-  
-  <script src="https://unpkg.com/prismjs@1.20.0/components/prism-core.min.js"></script>
-
-  
-  <script src="https://unpkg.com/prismjs@1.20.0/plugins/autoloader/prism-autoloader.min.js"
-    data-autoloader-path="https://unpkg.com/prismjs@1.20.0/components/"></script>
-
-<script src="../js/email-guard.js"></script>
+        <footer class="site-footer">
+            <p>&copy; 2026 李凯 · 南京大学大气科学学院</p>
+        </footer>
+    </div>
 </body>
 </html>
-
-

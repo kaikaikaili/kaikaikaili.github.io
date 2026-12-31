@@ -158,6 +158,8 @@ a.card:hover {
 }
 .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
 .card .sub { color: var(--muted); font-size: .92rem; }
+.card .sub + .sub { margin-top: 10px; }
+.cv-updated { margin-top: 24px; font-size: .92rem; color: var(--muted); }
 
 /* ---- chips ---- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }

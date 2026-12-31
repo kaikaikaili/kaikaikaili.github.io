@@ -10,8 +10,7 @@
     <link rel="alternate" type="application/rss+xml" title="李凯 Likai" href="/index.xml">
 <title>训练周报 · 2026-12-14 → 12-20（量回升 · 双 15km · HRV 谷底反弹）</title>
     <link rel="canonical" href="https://lkk31.cn/blog/posts/weekly-review-2026-12-20/">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+<script src="./../../../_assets/echarts.min.js"></script>
 <style>
 :root {
   --bg: #f7f8fa; --bg2: #ffffff; --bg3: #eef1f5;
@@ -80,7 +79,7 @@ footer .sig { letter-spacing: 0.1em; }
 <body>
 <div class="wrap">
 
-<a href="./../../blog/" class="back-home"><i class="fa-solid fa-arrow-left"></i> 返回博客</a>
+<a href="./../../" class="back-home">← 返回博客</a>
 
 <header class="hero">
   <div class="hero-label">COROS · Weekly Review · Week 51</div>
@@ -237,7 +236,7 @@ mk('chart-rhr', {
 mk('chart-stress', {
   xAxis: { type: 'category', data: ['12-14','12-15','12-16','12-17','12-18','12-19','12-20'], axisLabel: { color: '#8a93a3', fontSize: 11 }, axisLine: { lineStyle: { color: '#e2e7ee' } } },
   yAxis: { type: 'value', name: 'avg', nameTextStyle: { color: '#8a93a3', fontSize: 10 }, axisLabel: { color: '#8a93a3', fontSize: 11 }, splitLine: { lineStyle: { color: '#e2e7ee' } } },
-  series: [{ type: 'bar', data: [34,32,37,33,27,37,46], itemStyle: { color: function(p){ var v=[34,32,37,33,27,37,46][p.dataIndex]; return v>30 ? '#e8992e' : v>25 ? '#2f7fd9' : '#0ea477'; }, borderRadius: [3,3,0,0], barWidth: 28 } }] }]
+  series: [{ type: 'bar', data: [34,32,37,33,27,37,46], itemStyle: { color: function(p){ var v=[34,32,37,33,27,37,46][p.dataIndex]; return v>30 ? '#e8992e' : v>25 ? '#2f7fd9' : '#0ea477'; }, borderRadius: [3,3,0,0], barWidth: 28 } }]
 });
 
 var weight = mk('chart-weight', {

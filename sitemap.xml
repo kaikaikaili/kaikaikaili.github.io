@@ -2,47 +2,75 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lkk31.cn/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/en/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/about/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/publications/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/research/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/cv/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/blog/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://lkk31.cn/blog/posts/radar-deep-learning.html</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <loc>https://lkk31.cn/blog/posts/weekly-review-2026-12-21/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://lkk31.cn/blog/posts/marathon-running.html</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <loc>https://lkk31.cn/blog/posts/weekly-review-2026-12-20/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/weekly-review-2026-12-13/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/weekly-review-2026-12-07/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/tgrs-vertical-motion-retrieval.html</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/weekly-review-2026-11-30/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/blog/posts/weekly-review-2026-11-21/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/weekly-review-2026-11-16/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/radar-deep-learning.html</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/blog/posts/marathon-running.html</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/running/</loc>
-    <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://lkk31.cn/running/year-review/</loc>
@@ -53,7 +81,11 @@
     <lastmod>2026-11-22T00:00:00+00:00</lastmod>
   </url>
   <url>
-    <loc>https://lkk31.cn/footy/</loc>
+    <loc>https://lkk31.cn/running/poster/</loc>
     <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://lkk31.cn/footy/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url>
 </urlset>

@@ -1,7 +1,21 @@
 {
-	"name": "hugo-goa",
+	"name": "李凯 Likai",
+	"short_name": "李凯",
+	"description": "南京大学大气科学学院直博生 · 雷达气象 × 深度学习 · 跑步与数据",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#fcfcfa",
+	"theme_color": "#1c5d99",
 	"icons": [
-	],
-	"theme_color": "#ffffff",
-	"display": "standalone"
+		{
+			"src": "/favicon-32x32.png",
+			"sizes": "32x32",
+			"type": "image/png"
+		},
+		{
+			"src": "/apple-touch-icon.png",
+			"sizes": "152x152",
+			"type": "image/png"
+		}
+	]
 }

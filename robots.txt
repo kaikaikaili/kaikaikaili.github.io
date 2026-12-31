@@ -1,7 +1,7 @@
-# https://lkk31.xyz — robots.txt
+# https://lkk31.cn — robots.txt
 # 允许搜索引擎正常收录，屏蔽 AI 训练/内容抓取类爬虫
 
-Sitemap: https://lkk31.xyz/sitemap.xml
+Sitemap: https://lkk31.cn/sitemap.xml
 
 User-agent: *
 Allow: /

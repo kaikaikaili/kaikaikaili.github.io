@@ -6,6 +6,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.json">
     <link rel="alternate" type="application/rss+xml" title="李凯 Likai" href="/index.xml">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Likai Li | Nanjing University · Atmospheric Sciences</title>
@@ -18,27 +19,37 @@
     <meta property="og:image" content="https://lkk31.cn/fig/og-cover.png">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="../css/selfhost-fonts.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="./../css/academic.css">
+    <link rel="stylesheet" href="../css/academic.css">
     <link rel="alternate" hreflang="zh-CN" href="https://lkk31.cn/">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "李凯", "alternateName": "Likai", "url": "https://lkk31.cn/", "jobTitle": "PhD Student in Atmospheric Science", "affiliation": {"@type": "Organization", "name": "Nanjing University"}, "knowsAbout": ["Radar Meteorology", "Cloud Microphysics", "Deep Learning"]}</script>
 </head>
 <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+        <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 4.94-2.27 4.94-6.06 0-1.22-.26-2.34-.78-3.3.26-.86.3-1.8-.1-2.86 0 0-1.4-.45-4.6 1.7a13.38 13.38 0 0 0-7.04 0C4.28 4.8 2.88 5.25 2.88 5.25c-.4 1.06-.36 2-.1 2.86A6.02 6.02 0 0 0 2 11.16c0 3.79 1.8 5.71 4.94 6.06a3.37 3.37 0 0 0-.94 2.58V22"/></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 4l6.9 9.1L4.3 20h2.4l5.1-5.3L15.8 20H20l-7.2-9.5L19.5 4h-2.4l-4.6 4.9L8.2 4H4z"/></symbol>
+        <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="7.9" cy="7.7" r="1.1" fill="currentColor" stroke="none"/><path d="M7.9 10.8V17"/><path d="M11.2 17v-6.2h2.7a3.1 3.1 0 0 1 0 6.2h-2.7z"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+        <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></symbol>
+        <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+        <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 8-6-16-3 8H2"/></symbol>
+    </svg>
     <div class="container">
 
         <header class="site-header">
-            <img src="/fig/lk.webp" width="256" height="256" loading="lazy" alt="Likai Li" class="avatar">
-            <h1>Likai Li <span style="font-weight:400; color:var(--muted); font-size:1.3rem;">李凯</span></h1>
+            <img src="/fig/lk.webp" width="256" height="256" fetchpriority="high" decoding="async" alt="Likai Li" class="avatar">
+            <h1>Likai Li <span class="name-en">李凯</span></h1>
             <p class="affiliation">
                 <b>Nanjing University</b> · School of Atmospheric Sciences · Ph.D. Candidate (Radar Meteorology / Cloud Microphysics)
             </p>
             <div class="contact-row">
-                <a href="#" data-email title="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://github.com/kaikaikaili" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://x.com/lkk128143" target="_blank" rel="noopener noreferrer" title="Twitter / X"><i class="fab fa-twitter"></i></a>
-                <a href="https://orcid.org/0009-0007-5309-3924" target="_blank" rel="noopener noreferrer" title="ORCID"><i class="fab fa-orcid"></i></a>
-                <a href="./../" title="中文版" class="lang-toggle">中文</a>
+                <a href="#" data-email title="Email" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
+                <a href="https://github.com/kaikaikaili" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+                <a href="https://x.com/lkk128143" target="_blank" rel="noopener noreferrer" title="Twitter / X" aria-label="Twitter / X"><svg class="icon"><use href="#i-x"/></svg></a>
+                <a href="https://orcid.org/0009-0007-5309-3924" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><svg class="icon"><use href="#i-orcid"/></svg></a>
+                <a href="./../" title="中文版" aria-label="中文版" class="lang-toggle">中文</a>
             </div>
+            <noscript><p class="noscript-mail"><a href="mailto:221200031@smail.nju.edu.cn">221200031@smail.nju.edu.cn</a></p></noscript>
         </header>
 
         <div class="section-label">About</div>
@@ -51,11 +62,27 @@
             focus on quantitative retrieval problems in extreme weather systems such as typhoons.
         </p>
 
+        <div class="section-label">Now</div>
+        <ul class="now-list">
+            <li>
+                <span class="when">12-21</span>
+                <span>Latest <a href="./../blog/posts/weekly-review-2026-12-21/">weekly training report</a> (COROS, in Chinese) — Week 52: 50.3 km capped by a 20 km long run; 1,093.9 km for 2026</span>
+            </li>
+            <li>
+                <span class="when">12-03</span>
+                <span>TGRS paper accepted — retrieving typhoon vertical air motion from non-Doppler spaceborne radar; <a href="./../blog/posts/tgrs-vertical-motion-retrieval.html">paper summary</a> (in Chinese)</span>
+            </li>
+            <li>
+                <span class="when">Ongoing</span>
+                <span><a href="https://37l2v62l5p8ajuyfn71.traesite.cn/" target="_blank" rel="noopener noreferrer">Paper Radar</a> auto-tracks new papers related to my research (arXiv · ICML/ICLR · GRL/TGRS)</span>
+            </li>
+        </ul>
+
         <div class="section-label">Research</div>
         <div class="mission">
             <h3><span class="live-dot"></span>Ongoing Project · Student Basic Research Program</h3>
             <p>
-                <strong style="color:var(--ink);">Deep-Learning-Driven Quantitative Retrieval of Vertical Velocity of Typhoon Precipitation from Spaceborne Dual-Frequency Radar</strong><br>
+                <strong class="mission-title">Deep-Learning-Driven Quantitative Retrieval of Vertical Velocity of Typhoon Precipitation from Spaceborne Dual-Frequency Radar</strong><br>
                 Based on GPM-DPR dual-frequency radar observations, exploring deep learning approaches
                 for retrieving the vertical velocity of precipitation particles.
             </p>
@@ -66,11 +93,11 @@
                 <div class="lbl">Radar Meteo. · NJU</div>
             </div>
             <div class="fact">
-                <div class="num">859 km</div>
+                <div class="num">1093.9 km</div>
                 <div class="lbl">2026 Running · COROS</div>
             </div>
             <div class="fact">
-                <div class="num"><i class="fas fa-futbol" style="font-size:1.1rem;"></i> 12 Leagues</div>
+                <div class="num"><svg class="icon icon-num"><use href="#i-target"/></svg> 12 Leagues</div>
                 <div class="lbl">Match Probability Tool</div>
             </div>
         </div>
@@ -80,10 +107,10 @@
             <div class="nav-row">
                 <div>
                     <span class="nav-num">01</span>
-                    <h3>Profile <span style="font-weight:400; font-size:.85rem; color:var(--muted);">个人简介</span></h3>
+                    <h3>Profile <span class="h-en">个人简介</span></h3>
                     <p class="sub">Education, research directions and interests</p>
                 </div>
-                <span class="arrow"><i class="fas fa-angle-right"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-chevron"/></svg></span>
             </div>
         </a>
         <a href="./../cv/Likai_CV_2025.pdf" class="card">
@@ -93,66 +120,66 @@
                     <h3>Curriculum Vitae</h3>
                     <p class="sub">Education background and experience (PDF)</p>
                 </div>
-                <span class="arrow"><i class="fas fa-angle-right"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-chevron"/></svg></span>
             </div>
         </a>
         <a href="./../publications/" class="card">
             <div class="nav-row">
                 <div>
                     <span class="nav-num">03</span>
-                    <h3>Publications <span style="font-weight:400; font-size:.85rem; color:var(--muted);">学术成果</span></h3>
+                    <h3>Publications <span class="h-en">学术成果</span></h3>
                     <p class="sub">Papers, conference talks and research output</p>
                 </div>
-                <span class="arrow"><i class="fas fa-angle-right"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-chevron"/></svg></span>
             </div>
         </a>
         <a href="./../blog/" class="card">
             <div class="nav-row">
                 <div>
                     <span class="nav-num">04</span>
-                    <h3>Blog <span style="font-weight:400; font-size:.85rem; color:var(--muted);">博客</span></h3>
+                    <h3>Blog <span class="h-en">博客</span></h3>
                     <p class="sub">Technical notes, academic musings and life</p>
                 </div>
-                <span class="arrow"><i class="fas fa-angle-right"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-chevron"/></svg></span>
             </div>
         </a>
         <a href="https://37l2v62l5p8ajuyfn71.traesite.cn/" target="_blank" rel="noopener noreferrer" class="card radar">
             <div class="nav-row">
                 <div>
                     <span class="nav-num">05</span>
-                    <h3><span class="live-dot"></span>Paper Radar <span style="font-weight:400; font-size:.85rem; color:var(--accent-dark);">文献雷达</span></h3>
+                    <h3><span class="live-dot"></span>Paper Radar <span class="h-en">文献雷达</span></h3>
                     <p class="sub">Real-time tracking of new papers (arXiv · ICML/ICLR · GRL/TGRS and more)</p>
                 </div>
-                <span class="arrow"><i class="fas fa-external-link-alt"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-ext"/></svg></span>
             </div>
         </a>
         <a href="./../footy/" class="card tool">
             <div class="nav-row">
                 <div>
                     <span class="nav-num">06</span>
-                    <h3><i class="fas fa-futbol" style="color:var(--accent); font-size:.95rem;"></i> Match Probability <span style="font-weight:400; font-size:.85rem; color:var(--muted);">足球概率推演</span></h3>
+                    <h3><svg class="icon icon-pre"><use href="#i-target"/></svg> Match Probability <span class="h-en">足球概率推演</span></h3>
                     <p class="sub">Weighted-Poisson outcome modeling and over/under backtesting (12 leagues · 13k historical matches)</p>
                 </div>
-                <span class="arrow"><i class="fas fa-angle-right"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-chevron"/></svg></span>
             </div>
         </a>
         <a href="./../running/" class="card tool">
             <div class="nav-row">
                 <div>
                     <span class="nav-num">07</span>
-                    <h3><i class="fas fa-person-running" style="color:var(--accent); font-size:.95rem;"></i> Running Archive <span style="font-weight:400; font-size:.85rem; color:var(--muted);">跑步档案</span></h3>
+                    <h3><svg class="icon icon-pre"><use href="#i-pulse"/></svg> Running Archive <span class="h-en">跑步档案</span></h3>
                     <p class="sub">2024–2026 mileage trends, pace analysis and auto-generated weekly COROS reports</p>
                 </div>
-                <span class="arrow"><i class="fas fa-angle-right"></i></span>
+                <span class="arrow"><svg class="icon"><use href="#i-chevron"/></svg></span>
             </div>
         </a>
 
         <footer class="site-footer">
             <div class="social">
-                <a href="https://x.com/lkk128143" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
-                <a href="https://github.com/kaikaikaili" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                <a href="#" data-email title="Email"><i class="fas fa-envelope"></i></a>
-                <a href="https://orcid.org/0009-0007-5309-3924" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid"></i></a>
+                <a href="https://x.com/lkk128143" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><svg class="icon"><use href="#i-x"/></svg></a>
+                <a href="https://github.com/kaikaikaili" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+                <a href="#" data-email aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
+                <a href="https://orcid.org/0009-0007-5309-3924" target="_blank" rel="noopener noreferrer" aria-label="ORCID"><svg class="icon"><use href="#i-orcid"/></svg></a>
             </div>
             <p>&copy; 2026 Likai Li · School of Atmospheric Sciences, Nanjing University</p>
         </footer>
